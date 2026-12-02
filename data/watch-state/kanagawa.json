@@ -1,7 +1,7 @@
 {
  "sources": {
   "https://www.pref.kanagawa.jp/sitemap_index.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.city.yokohama.lg.jp/": {
@@ -183,7 +183,22 @@
     "1eca03b10073",
     "afd57eaff8cd",
     "3ffb2fdad852",
-    "3f85f87b3c75"
+    "3f85f87b3c75",
+    "882774b0ea5e",
+    "530511354b08",
+    "1542fd5fdb57",
+    "664e816799c8",
+    "899bb5339916",
+    "ef28d1be3513",
+    "e087874e3454",
+    "f734a50a3e60",
+    "6893a5a61da9",
+    "a72c11d9e4a6",
+    "98dd55733432",
+    "8c2c9f17fcee",
+    "2764ea6c1b92",
+    "4b7c237c2c0e",
+    "84d7a80aaa36"
    ]
   },
   "https://www.city.kamakura.kanagawa.jp/oshirase/index.html": {
@@ -254,7 +269,10 @@
     "9cd346d9e815",
     "66f5fc973905",
     "2b76a161e5ea",
-    "ef8fcca07ad3"
+    "ef8fcca07ad3",
+    "9566c5252d62",
+    "8864c7d7b97b",
+    "a3cafcde2d71"
    ]
   },
   "https://www.city.fujisawa.kanagawa.jp/shinchaku/index.html": {
@@ -333,11 +351,22 @@
     "34f486077402",
     "b6866106385c",
     "3a4b7b3bbc6f",
-    "4f87c9207ca4"
+    "4f87c9207ca4",
+    "cf985360d7cf",
+    "b5b0b5657f2b",
+    "f0c70ffe8888",
+    "a35f0dc76209",
+    "c3bb9bab9699",
+    "34025038655e",
+    "57594cf7375d",
+    "47f815cf3bdc",
+    "d06628604a86",
+    "2075ad27d435",
+    "0d06ecf1e255"
    ]
   },
   "https://www.city.odawara.kanagawa.jp/sitemap.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.city.chigasaki.kanagawa.jp/about/update.html": {
@@ -683,7 +712,107 @@
     "f6044f94e9ee",
     "f60de95b4562",
     "3f151517cb84",
-    "dd032986317d"
+    "dd032986317d",
+    "23742bac9380",
+    "4495c59ffcbb",
+    "2ce03dbdc730",
+    "2d86d07f111d",
+    "1f7895f687fa",
+    "5a00b061008f",
+    "95ed10c36327",
+    "97958299ebf8",
+    "92850881120a",
+    "0a837cb62840",
+    "9e27e1d258f3",
+    "7f77406b9913",
+    "54e90db75b71",
+    "5b3fbe0ba237",
+    "a20e3417efc6",
+    "22c3ef0315fb",
+    "fa4d6d2038c7",
+    "c2ef0ca9d503",
+    "b70f261c85c7",
+    "1046301d51d9",
+    "9843d930f12f",
+    "ee024168b462",
+    "da5b3b4e48df",
+    "81528c9986b0",
+    "a60dd9db9095",
+    "a75e880e8d65",
+    "f3980e08537d",
+    "96bf83bccba9",
+    "29d5de2399c7",
+    "505de2b288a3",
+    "3ce9b1b1a958",
+    "20d331e46817",
+    "a5251a51086d",
+    "96a76dd1726e",
+    "b10d79a34b93",
+    "202539d71a5d",
+    "f80bca3239cb",
+    "91ece1757af5",
+    "fb45cb25ce88",
+    "2288f61e8b4b",
+    "6013b007b48e",
+    "b7a86f69961d",
+    "8cb95e05bf43",
+    "24b7c6e4471c",
+    "d0c1cd3daf91",
+    "105acd6e4717",
+    "d8147d0e5560",
+    "2b614d7c088f",
+    "9b7ce8dd8ed4",
+    "5b0d9b26ea75",
+    "e8741da544a4",
+    "982955bb8bac",
+    "c32cbf6e819a",
+    "1ad2001a070e",
+    "9297249c2659",
+    "266cda413fe9",
+    "19e1039822b5",
+    "8a0520b29073",
+    "3f7929dbe33e",
+    "4025704cf77d",
+    "d3b93e3eec24",
+    "d7f6f6ac2b7e",
+    "e52f866e075d",
+    "d3a95c4fe780",
+    "df1e25be89d9",
+    "4737bd5d6981",
+    "ef40f463b134",
+    "d9f7bc9e0ef3",
+    "d75cf7c43665",
+    "7c198c04027e",
+    "b8f8a88ac3b7",
+    "776a405c37b3",
+    "49dd948bedb6",
+    "3914685c2423",
+    "bea02fbc0ea2",
+    "1c25826429ce",
+    "b17e9d6c4e68",
+    "fac437e51212",
+    "be5a3ababad2",
+    "19b273a124b4",
+    "2ae4981a6c75",
+    "2e8c43d73ae6",
+    "fdcacc3457d9",
+    "4e93a1be6a62",
+    "4d30361ab2db",
+    "55b59a71afd5",
+    "001531da2a6f",
+    "19289896da82",
+    "22708f1aa1be",
+    "725a838210cc",
+    "f9e9a75f047b",
+    "3ab48b212e18",
+    "609c836a9a2a",
+    "8a1cde13b1ad",
+    "e605eb9ae9ce",
+    "68c95fe13491",
+    "32eea61c3b54",
+    "29e5c0208e5e",
+    "34d43f00721e",
+    "57369f64eae2"
    ]
   },
   "https://www.city.zushi.kanagawa.jp/news.rss": {
@@ -718,15 +847,18 @@
     "5105d43d454b",
     "6194432a5a48",
     "34009c8fbb63",
-    "a0b82beb4aa0"
+    "a0b82beb4aa0",
+    "f8cedf2c442f",
+    "28571fb02485",
+    "9ff0b6a7b17e"
    ]
   },
   "https://www.city.miura.kanagawa.jp/sitemap.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-11-30",
    "seen": []
   },
   "https://www.town.hayama.lg.jp/sitemap.xml": {
-   "lastmod": "2026-11-25",
+   "lastmod": "2026-12-01",
    "seen": []
   },
   "https://www.town.ninomiya.kanagawa.jp/rss/rss_new.xml": {
@@ -761,7 +893,14 @@
     "becb52a507f3",
     "c2efffc2890b",
     "6464cb4edfda",
-    "735d31cda79a"
+    "735d31cda79a",
+    "555197944361",
+    "296324a65a64",
+    "ec5843822e36",
+    "130a3ac0936d",
+    "2d89eb362cf6",
+    "4c27f124a566",
+    "19d50a6524b5"
    ]
   },
   "https://www.town.manazuru.kanagawa.jp/news.html": {
@@ -783,7 +922,7 @@
    ]
   },
   "https://www.town.yugawara.kanagawa.jp/sitemap_index.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   }
  }

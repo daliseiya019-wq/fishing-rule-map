@@ -112,7 +112,39 @@
     "6025a7e6798d",
     "6ec2b3a282b9",
     "9d31880e8910",
-    "20280d4ab3b3"
+    "20280d4ab3b3",
+    "2cf80c901146",
+    "24d84278a658",
+    "1e609bd779da",
+    "f22303263dbf",
+    "c2674cf9bf27",
+    "0c94422affd2",
+    "e9159550e98d",
+    "9e4249885247",
+    "a3fb801cedc8",
+    "6bec71bdf0d0",
+    "f6f84fb6361c",
+    "3cee8188217b",
+    "a64d8a83360a",
+    "a601e1158239",
+    "bd9227daec61",
+    "5a551ee23db4",
+    "6b7ce2396bd6",
+    "1019875b32b9",
+    "e0924c657a43",
+    "7992f233aad7",
+    "95403ebbe7b3",
+    "78a2e99f3177",
+    "357aa731ad9f",
+    "b1d02ac5174f",
+    "8d9edd9ec574",
+    "8d99d689ef95",
+    "d18ab9d0f623",
+    "b701f82ee98f",
+    "5d683cf534ce",
+    "e7355cf1cf19",
+    "30d542dfdce0",
+    "077b1cca55a0"
    ]
   },
   "https://www.city.kagoshima.lg.jp/shinchaku/index.html": {
@@ -192,15 +224,37 @@
     "819bc7cb6de5",
     "baa8e953f10e",
     "81cd25e85044",
-    "53930c227d45"
+    "53930c227d45",
+    "35690ede36db",
+    "794afab1ac74",
+    "a98cbe38c389",
+    "fb3ecf9e0820",
+    "05c1a7b9a970",
+    "07abf25d2c55",
+    "82864812fb0f",
+    "3458d7a17d54",
+    "e1e114fc2fe3",
+    "d39b1ff76777",
+    "6f3e57f1851e",
+    "7b89d9d590e0",
+    "c014c599eaf5",
+    "47e7c503cda9",
+    "e244591ece54",
+    "bd8e4c2d19e2",
+    "0bc97a83c072",
+    "b77e5e5efc19",
+    "de21a07040b7",
+    "d2ee26e281aa",
+    "165a6c1c498f",
+    "371b9f7e0434"
    ]
   },
   "https://www.city.makurazaki.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.city.akune.lg.jp/sitemap.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.city.kagoshima-izumi.lg.jp/": {
@@ -290,11 +344,35 @@
     "c523431717c1",
     "da0c0fd366e9",
     "155cfc8d5bd3",
-    "48ccf9aa40f8"
+    "48ccf9aa40f8",
+    "7dee83873190",
+    "0a580eb207b2",
+    "1d4217ce0ded",
+    "a0e4d896c8f9",
+    "2c649a799788",
+    "fcee15e6970f",
+    "64b5b2351f6a",
+    "de2072936cea",
+    "82fe4960e133",
+    "8aaf0c8b3b9f",
+    "c3a470434132",
+    "2e5b167746be",
+    "b4ea2bfe6e3a",
+    "7d4cef20084e",
+    "0a6295fc36be",
+    "944e27a67c86",
+    "5a2faa3cc28d",
+    "f40dd6ffe27b",
+    "af9d1f1e5283",
+    "485915369cb3",
+    "cd80fc0354d3",
+    "9ae53aa3f55d",
+    "bdd532e7e15b",
+    "92019a81dfd4"
    ]
   },
   "https://www.city.satsumasendai.lg.jp/sitemap.xml": {
-   "lastmod": "2026-11-25",
+   "lastmod": "2026-12-01",
    "seen": []
   },
   "https://www.city.hioki.kagoshima.jp/kouho/home/shinchaku.html": {
@@ -377,7 +455,34 @@
     "4417d253b7e0",
     "46cf585f3725",
     "b6513649a02f",
-    "606c6c64f009"
+    "606c6c64f009",
+    "3b8f672913a2",
+    "2474d3a3025d",
+    "acd5cf6ff0f8",
+    "3f78ee617aee",
+    "c1fe7ae45a37",
+    "7efd6f7be785",
+    "0fc326388a2d",
+    "b961cecac542",
+    "b7e17eb7e817",
+    "e079cf559dbd",
+    "30ac980841dd",
+    "afe58df4e9c0",
+    "3ffbf4676816",
+    "bc6670a5ac57",
+    "94a50366c92c",
+    "ea8f6f6b2043",
+    "4c4e85880b0f",
+    "d7e13f1c01e2",
+    "0101ae5a9a78",
+    "a5fab29915cf",
+    "578e5e5c5094",
+    "961f5ee5de88",
+    "e26233e9d322",
+    "d1256cae73c9",
+    "760709f0ea37",
+    "45718dd6e58b",
+    "2f25995de1db"
    ]
   },
   "https://www.city-kirishima.jp/hisyokouhou/shinchaku.html": {
@@ -452,7 +557,14 @@
     "83a4410a307f",
     "43904f03e362",
     "9bd7eaefe927",
-    "2e5ba3d6608b"
+    "2e5ba3d6608b",
+    "73a9c6f0b52c",
+    "3fb593ab3ce1",
+    "f4a2246961ef",
+    "c1d414d3d8ed",
+    "ab019d0db054",
+    "fe396e0b24bb",
+    "304f9af77293"
    ]
   },
   "https://www.city.ichikikushikino.lg.jp/shinchaku.html": {
@@ -572,15 +684,38 @@
     "ac6c7d8f9ada",
     "acbc01a3d27d",
     "4905046812e3",
-    "da63de39a818"
+    "da63de39a818",
+    "69400fb5e339",
+    "729cb7cfdc51",
+    "e987c2bb703d",
+    "eb3139ab9111",
+    "728add7b8f68",
+    "9445edf17013",
+    "c27fbbc79926",
+    "8bd8ac5a52b5",
+    "b37d39f20d88",
+    "7fcfbbb73d4f",
+    "96d4692d1876",
+    "88c10529675c",
+    "adf3b3f4258d",
+    "a5d60e5ebb68",
+    "1b624ade9547",
+    "7ed6b6a8f97c",
+    "07e729ad70bc",
+    "9b4dd68d8130",
+    "f5174ca73021",
+    "c1c65892af85",
+    "dbd0c532e92c",
+    "251761d9e016",
+    "8089bece3e30"
    ]
   },
   "https://www.city.minamisatsuma.lg.jp/sitemap.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.city.shibushi.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.city.amami.lg.jp/shinchaku/index.html": {
@@ -654,7 +789,30 @@
     "1d2da74c3f79",
     "ce54ed21514a",
     "dcc5340098ba",
-    "a29ba0f53a6f"
+    "a29ba0f53a6f",
+    "74c811cedfcd",
+    "48d487a71ae2",
+    "f37d3e7eca60",
+    "a78f1c125cfc",
+    "e56de83abb88",
+    "a40f0b1af1e9",
+    "79f1aedfda38",
+    "202cab5d5ba0",
+    "6c831ba45e74",
+    "949b5ab95641",
+    "2668c5ca42ae",
+    "4540913467eb",
+    "2e7d35220b94",
+    "8ac095964845",
+    "967b1aa5f946",
+    "59d118174626",
+    "9a1239e1c356",
+    "dd242ff09b05",
+    "9fee9de86c34",
+    "03a0bc8bdaa1",
+    "0e744dd54bdd",
+    "f96f34b2599b",
+    "98aca5a66f43"
    ]
   },
   "https://www.city.minamikyushu.lg.jp/news.html": {
@@ -755,11 +913,11 @@
    ]
   },
   "http://www.tokara.jp/sitemap.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.town.nagashima.lg.jp/wp-sitemap.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-01",
    "seen": [
     "cbf25644c4fd"
    ]
@@ -907,15 +1065,18 @@
     "a57de5bceaf7",
     "287e4d8ef882",
     "9ee44c600c57",
-    "7ae362ada314"
+    "7ae362ada314",
+    "70631d287357",
+    "2fad5561be24",
+    "f6ef3daeefb7"
    ]
   },
   "http://www.town.minamitane.kagoshima.jp/sitemap.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-01",
    "seen": []
   },
   "https://www.town.yakushima.kagoshima.jp/sitemap.xml": {
-   "lastmod": "2026-11-16",
+   "lastmod": "2026-12-01",
    "seen": []
   },
   "https://www.vill.yamato.lg.jp/kikaku/shinchaku.html": {
@@ -1040,7 +1201,8 @@
     "7bc78a70e7f5",
     "e17e9fa1fdc1",
     "99ceb639d16f",
-    "b909e0125eb0"
+    "b909e0125eb0",
+    "311f9efe6e41"
    ]
   },
   "https://www.uken.net/": {
@@ -1175,7 +1337,20 @@
     "d95c5c80068b",
     "058cc2c18557",
     "fc8cae7d8f84",
-    "1ae91cf8bf6c"
+    "1ae91cf8bf6c",
+    "f435735801de",
+    "c9b2903b9695",
+    "f3f8fc7422ed",
+    "6d9141aebf54",
+    "ffe27a34ccc1",
+    "b8953c82c28c",
+    "e4f935f6f425",
+    "218457bc5320",
+    "f6eeb6e8595d",
+    "ad2ac9a4499a",
+    "0f524504be71",
+    "be8c9e6b8ddd",
+    "6c8da3496601"
    ]
   },
   "https://www.town.tatsugo.lg.jp/ryugakukan/chose/machinoshisetsu/idx-dayori.html": {
@@ -1363,7 +1538,14 @@
     "751e6aca1bcc",
     "2e7d3716f03d",
     "b9da3fc7c8ac",
-    "e57e5f629941"
+    "e57e5f629941",
+    "7f872ae74cb1",
+    "3ffb7fbcdddc",
+    "ece5730f91f3",
+    "7ab76354ba9d",
+    "97cc27c344d9",
+    "369a0786f43a",
+    "2fa11b033a0d"
    ]
   },
   "https://www.town.amagi.lg.jp/oshirase/oshirase/rss.xml": {
@@ -1468,7 +1650,13 @@
     "3578d0c2f2ff",
     "eff143b6a773",
     "273dd922a3db",
-    "017ea413c4e2"
+    "017ea413c4e2",
+    "4f70e9901107",
+    "a2e7de81c9f9",
+    "f149072d5e79",
+    "77bf2c271566",
+    "2a806904b17c",
+    "015069bed28d"
    ]
   },
   "https://www.town.isen.kagoshima.jp/mirai/oshirase.html": {
@@ -1551,7 +1739,11 @@
     "423c127422de",
     "a745fdc42b21",
     "8e0a52bd9d54",
-    "505356933178"
+    "505356933178",
+    "35a15ed63581",
+    "7281a5781f2f",
+    "118dc687d3b4",
+    "24760cc26272"
    ]
   },
   "https://www.town.wadomari.lg.jp/rss.xml": {
@@ -1561,11 +1753,12 @@
     "ca9baa0ca997",
     "9c5fc84bf145",
     "02b38537a0e9",
-    "7deef0539e75"
+    "7deef0539e75",
+    "ba93fa6f2b26"
    ]
   },
   "https://www.town.china.lg.jp/sitemap.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-01",
    "seen": []
   },
   "https://www.yoron.jp/": {

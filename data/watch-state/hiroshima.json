@@ -1,7 +1,7 @@
 {
  "sources": {
   "https://www.pref.hiroshima.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.city.hiroshima.lg.jp/newslist.html": {
@@ -137,11 +137,47 @@
     "9688d353bd95",
     "eddb7248f240",
     "e198e1dc14d4",
-    "13489ba5afad"
+    "13489ba5afad",
+    "b593b86713fe",
+    "bff5c7cd665a",
+    "9e20043f24d6",
+    "5d6a62497919",
+    "0f362b8e63da",
+    "efcee0e77d3c",
+    "387db385ef63",
+    "a3d3ac2bee70",
+    "918916c5e71a",
+    "6209fa3b5118",
+    "0995cfa6bce4",
+    "207574be13ff",
+    "6952be41c6a5",
+    "a6e6c87a1262",
+    "b8f2ac0cc7ef",
+    "26a631f76173",
+    "de586cebea85",
+    "a72ef7c6e24b",
+    "3037a035a11b",
+    "2e96994baeac",
+    "9735a0990e24",
+    "c6ce0d7799c2",
+    "36bc62609efa",
+    "e80c0f25bb34",
+    "5aabfe3fc2a3",
+    "f029bfc4e6fd",
+    "78d0d1aa7a7e",
+    "ba67c249954a",
+    "6b3ffae9f747",
+    "1ee8790a38cb",
+    "4fd56c7fae41",
+    "bd671e7be511",
+    "3c14f52d46ae",
+    "73bcb23dd316",
+    "6f7ad7324aee",
+    "547e1d59feae"
    ]
   },
   "https://www.city.kure.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.city.takehara.lg.jp/news_list.html": {
@@ -171,15 +207,15 @@
    ]
   },
   "https://www.city.mihara.hiroshima.jp/sitemap_index.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.city.onomichi.hiroshima.jp/sitemap_index.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "http://www.city.fukuyama.hiroshima.jp/sitemap_index.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.city.otake.hiroshima.jp/sitemap.xml": {
@@ -187,11 +223,11 @@
    "seen": []
   },
   "https://www.city.higashihiroshima.lg.jp/sitemap.xml": {
-   "lastmod": "2026-11-25",
+   "lastmod": "2026-12-01",
    "seen": []
   },
   "https://www.city.hatsukaichi.hiroshima.jp/sitemap_index.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.city.etajima.hiroshima.jp/index2.html": {
@@ -201,7 +237,8 @@
     "d38fd7d5ede0",
     "87e1b4aaf3b3",
     "1fa87f1ec7f4",
-    "5c3b47ae9330"
+    "5c3b47ae9330",
+    "6a04cd122a5a"
    ]
   },
   "https://www.town.osakikamijima.hiroshima.jp/": {

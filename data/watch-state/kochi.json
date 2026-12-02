@@ -1,7 +1,7 @@
 {
  "sources": {
   "https://www.city.kochi.kochi.jp/sitemap_index.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.city.muroto.kochi.jp/": {
@@ -98,7 +98,21 @@
     "89544e2abd84",
     "abca5c2c014c",
     "a2b5764b80e8",
-    "2f2665935aee"
+    "2f2665935aee",
+    "f51e2247c203",
+    "ea4d182ac456",
+    "6bb560a396ea",
+    "13a35d85e326",
+    "ef987c6668ad",
+    "2109bd3cec27",
+    "0f921e014c79",
+    "8c86dbf7f2ac",
+    "6d68ff017e2a",
+    "bf7fddf9201e",
+    "237dd2caabf1",
+    "85e04cb431c9",
+    "0ddf46694037",
+    "9d205d20b8a0"
    ]
   },
   "https://www.city.nankoku.lg.jp/": {
@@ -176,12 +190,109 @@
     "3cd347e1a784",
     "2038496f691f",
     "50cfff156b45",
-    "ca84041709a4"
+    "ca84041709a4",
+    "363b383bd345",
+    "b88629706461",
+    "e976b9648c87",
+    "cbf0254e3396"
    ]
   },
   "https://www.city.tosa.lg.jp/": {
    "lastmod": null,
-   "seen": []
+   "seen": [
+    "20d9f05dbc48",
+    "e0b4fd84cf02",
+    "f2f1e8e71a03",
+    "e6d112b1f846",
+    "f9b964db7336",
+    "f07151de63ae",
+    "4c7b5e07908a",
+    "4db3cc5c20d9",
+    "853e265dc478",
+    "0e88f2da8ed8",
+    "f58ba07be843",
+    "0ec47e9c6304",
+    "7ec4e27dec35",
+    "17bdca1013ef",
+    "417d4eb0e243",
+    "102011b3f0bd",
+    "5713868c6fff",
+    "0bd00771938a",
+    "26eba8f76dce",
+    "e01e0207d3bc",
+    "0d7f769582a3",
+    "5a8f08269c82",
+    "2e95d222d532",
+    "032efebe8ffa",
+    "6911a4b4dc2a",
+    "787c645c82be",
+    "eb465f4accf6",
+    "35028f7d241d",
+    "d36a3988884b",
+    "7ef920ebac99",
+    "836e65e3162a",
+    "cf6a2035e4d2",
+    "7507ca16158a",
+    "1dccfb43297f",
+    "7cc92ac2f3ec",
+    "8f2ca8379de5",
+    "08c419677383",
+    "2ef548f72945",
+    "26d2d528ef3d",
+    "ffc6ac272ba4",
+    "6c5f2d72b99c",
+    "06356af34232",
+    "b1a074720f8f",
+    "9b8260854ff9",
+    "ad0d166a508e",
+    "4c48db209694",
+    "6215284f31ad",
+    "f72b613ef4b0",
+    "c701002c0e89",
+    "efd3b41f4144",
+    "8c1c11b892a9",
+    "5d2110a86872",
+    "5b0614651be0",
+    "3a79f1d8b6a7",
+    "275a9e42b707",
+    "3872286c3e5f",
+    "40ad6fd18dfa",
+    "a6f7758ddb40",
+    "735324e31847",
+    "5e63b39daf66",
+    "bd88ce7b268a",
+    "1e5330c2387c",
+    "173a3e417bc1",
+    "f81039ae03a5",
+    "8011e8118f96",
+    "57d65ab0c68d",
+    "707cc0813061",
+    "9c7693dc616b",
+    "6573d0416260",
+    "053c44b83fc5",
+    "944b2d17d721",
+    "8fdc7b32c1ef",
+    "515c3d22a178",
+    "3c3f426b42f1",
+    "4f658c01491e",
+    "b8e4cf0db9b9",
+    "8d6b68b86db2",
+    "7f65eda28cca",
+    "e40c93b63d46",
+    "40bd23b9d7ff",
+    "cf195b2cc0d1",
+    "d25a444245e7",
+    "7fa742ebeb61",
+    "415c4b95bba2",
+    "4044d1339e43",
+    "19f35a12ee73",
+    "82deb6b36e72",
+    "9fc85e94d245",
+    "ab279be3e96b",
+    "407c50bc399a",
+    "d2e70cff2655",
+    "b7d778579643"
+   ]
   },
   "https://www.city.susaki.lg.jp/": {
    "lastmod": null,
@@ -276,7 +387,17 @@
     "518c1eb81b3d",
     "8d6161af3b32",
     "4eb92203264e",
-    "466c20e3d0b0"
+    "466c20e3d0b0",
+    "87069cbb8f11",
+    "a7cb8cfb2a5f",
+    "ad539589eb0f",
+    "26f771985857",
+    "0dda9e4019eb",
+    "4aacb6290374",
+    "0f8c8243a393",
+    "14bdfabc5c64",
+    "7766281ce5cc",
+    "c3aedc17121f"
    ]
   },
   "https://www.city.sukumo.kochi.jp/": {
@@ -309,7 +430,7 @@
    ]
   },
   "https://www.city.shimanto.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.city.kochi-konan.lg.jp/news_list.html": {
@@ -414,7 +535,9 @@
     "90642c3320f4",
     "169869996dca",
     "e7f39a8c2537",
-    "15134ff0d385"
+    "15134ff0d385",
+    "9b7feb19db25",
+    "1f831ac93e50"
    ]
   },
   "https://www.town.shimanto.lg.jp/news/": {
@@ -520,7 +643,13 @@
     "e0e29d971bf7",
     "8a21813d9d98",
     "9d406fa6b99a",
-    "0f120b231a0b"
+    "0f120b231a0b",
+    "a95ba86eab54",
+    "00a9e4292666",
+    "691f97a87191",
+    "f967455321ca",
+    "52bf0da98356",
+    "422a8f8e6db8"
    ]
   },
   "https://www.town.otsuki.kochi.jp/": {
@@ -662,7 +791,15 @@
     "04e8fe103258",
     "2d3ca604f5a7",
     "c135dcff0c62",
-    "0559417195c0"
+    "0559417195c0",
+    "9f26e30fcef5",
+    "7a83b034f415",
+    "d38d388780b2",
+    "f987b2fd7064",
+    "11c44e8a93d8",
+    "f3b5908f892a",
+    "c9e6ca39d463",
+    "bfbf9ea3895d"
    ]
   }
  }

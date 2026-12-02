@@ -51,7 +51,8 @@
     "c16e57ead783",
     "99a4c8f0bb20",
     "cf1b6a182410",
-    "1c7b9c11a5c3"
+    "1c7b9c11a5c3",
+    "6a553fd6b292"
    ]
   },
   "https://www.city.nanao.lg.jp/oshirase/index.html": {
@@ -106,39 +107,61 @@
     "57caab9c02ae",
     "7a09e8149906",
     "d37a31b17d99",
-    "1991af675def"
+    "1991af675def",
+    "f4eb652e3ced",
+    "c8e4bf26730b",
+    "491ce32498e6",
+    "94eac7872143",
+    "4032f03f8919",
+    "7c22d0d7e362",
+    "9e919357591f",
+    "896248fbfdaa",
+    "4390b3a16688",
+    "883fdc34deab",
+    "1cc9676b7532",
+    "5d5fac626556",
+    "dc646ad01ba3",
+    "eec53312f8f9",
+    "5bd8a85f69af",
+    "1dc4ec012f9a",
+    "e04c14864cd6",
+    "b1b118627f64",
+    "15a707b2034c",
+    "77a6ff291ea9",
+    "08b1050d10a7",
+    "4c55d71c4380"
    ]
   },
   "https://www.city.komatsu.lg.jp/sitemap.xml": {
-   "lastmod": "2026-11-01",
+   "lastmod": "2026-12-01",
    "seen": []
   },
   "https://www.city.wajima.ishikawa.jp/sitemap.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.city.suzu.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.city.hakui.lg.jp/sitemap.xml": {
-   "lastmod": "2026-11-20",
+   "lastmod": "2026-12-01",
    "seen": []
   },
   "https://www.city.hakusan.lg.jp/sitemapxml.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.town.shika.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.town.anamizu.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.town.noto.lg.jp/sitemap.xml": {
-   "lastmod": "2026-11-17",
+   "lastmod": "2026-12-01",
    "seen": []
   }
  }

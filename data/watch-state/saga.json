@@ -316,15 +316,22 @@
     "253031ab3e67",
     "6515dcc2446d",
     "05af87c0599a",
-    "9a1075f28d25"
+    "9a1075f28d25",
+    "475d448cee55",
+    "8ca5c4ed67e8",
+    "e6af793b7685",
+    "708b0a83cbd6",
+    "0078f3f56b08",
+    "3ce47721eb27",
+    "e4a045b6e50f"
    ]
   },
   "https://www.city.saga.lg.jp/sitemap.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-01",
    "seen": []
   },
   "https://www.city.karatsu.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.city.imari.saga.jp/services/rdf/rss10/1052.xml": {
@@ -344,7 +351,18 @@
     "ffb6dde2e322",
     "8a670fb90fbe",
     "b3d63ab203eb",
-    "772466c877bb"
+    "772466c877bb",
+    "06979a44ef26",
+    "7f3b8d700482",
+    "073ba60fc797",
+    "8f1f61c64dbb",
+    "5c7e96831341",
+    "53e95eaf35c9",
+    "70692d5090b9",
+    "eace493ec6d3",
+    "be1a886d485a",
+    "21279ff56414",
+    "980757760906"
    ]
   },
   "https://www.city.saga-kashima.lg.jp/rss/rss_output.php": {
@@ -369,7 +387,16 @@
     "16afe36a339c",
     "8957c54c424a",
     "8e1fae73cfd2",
-    "f27436056bcd"
+    "f27436056bcd",
+    "e4b3a4e6b736",
+    "c7a501331e6e",
+    "d6b9ad5d8c62",
+    "f1cd60bd8d9e",
+    "6fd24084256b",
+    "08be1acc859a",
+    "0f98b8b1225b",
+    "dc45044e79fb",
+    "1f9ee287dc6a"
    ]
   },
   "https://www.city.kanzaki.saga.jp/rss/rss.xml": {
@@ -398,7 +425,7 @@
    ]
   },
   "http://www.town.genkai.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-11-27",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.town.shiroishi.lg.jp/rss/topics.xml": {
@@ -423,7 +450,11 @@
     "84be2133def5",
     "d8074412aff6",
     "63622040dee0",
-    "ca0495f12415"
+    "ca0495f12415",
+    "b9788c73a933",
+    "12566570ba05",
+    "f23a1147ce67",
+    "0c7f63d8ba3e"
    ]
   },
   "https://www.town.tara.lg.jp/rss/new.xml": {
@@ -448,7 +479,12 @@
     "764b6809a378",
     "002e7e357798",
     "2ff16d1e74d3",
-    "ebd21c065f67"
+    "ebd21c065f67",
+    "b708c4d763c4",
+    "8efc003d2abd",
+    "8490cf46a37f",
+    "9a89da27b703",
+    "ca1155931f4d"
    ]
   }
  }

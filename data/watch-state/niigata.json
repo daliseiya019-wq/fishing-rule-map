@@ -1,7 +1,7 @@
 {
  "sources": {
   "https://www.pref.niigata.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.city.niigata.lg.jp/": {
@@ -84,11 +84,20 @@
     "8fba37e499cd",
     "9455614adcc5",
     "6bcf6b90fc47",
-    "66806ae67111"
+    "66806ae67111",
+    "7cb6ff8a0fa1",
+    "a63d118aaf11",
+    "f959166b64bc",
+    "d52d170b4d52",
+    "0fb274241f9f",
+    "f3e15ddb7fe1",
+    "bb8ca09abf4f",
+    "df739f0072a0",
+    "f3f2535fa717"
    ]
   },
   "https://www.city.kashiwazaki.lg.jp/sitemap.xml": {
-   "lastmod": "2026-11-24",
+   "lastmod": "2026-12-01",
    "seen": []
   },
   "https://www.city.shibata.lg.jp/": {
@@ -103,11 +112,11 @@
    ]
   },
   "https://www.city.murakami.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.city.itoigawa.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.city.joetsu.niigata.jp/rss/10/list1.xml": {
@@ -144,11 +153,23 @@
     "ecf89ebc19c8",
     "01cc7f7e688d",
     "dc44a804d364",
-    "0905b530149c"
+    "0905b530149c",
+    "5bcc7edaf3df",
+    "9e2e2255e3ca",
+    "6ecb244c375a",
+    "006479c5de4c",
+    "ae7dbd1e5001",
+    "617e95da5c0f",
+    "2a45c09362ef",
+    "13e8d18454e9",
+    "5bfff38470f2",
+    "8155d9a46228",
+    "3261197f592a",
+    "453c3a387d28"
    ]
   },
   "https://www.city.sado.niigata.jp/sitemap_index.xml": {
-   "lastmod": "2026-11-27",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.town.izumozaki.niigata.jp/topics": {
@@ -196,11 +217,13 @@
     "72c73304f10d",
     "ce1505b7cb49",
     "76dd4fe7d408",
-    "7b1c8938826f"
+    "7b1c8938826f",
+    "4fdaa045dd50",
+    "cacc03da457d"
    ]
   },
   "https://www.vill.awashimaura.lg.jp/wp-sitemap.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-11-27",
    "seen": [
     "b2ce210ca92d",
     "bbe3a0c295b4",

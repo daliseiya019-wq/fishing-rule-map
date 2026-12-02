@@ -86,7 +86,50 @@
     "acfe79c5b7e6",
     "26961cac840e",
     "859983f97688",
-    "c3bed74cb539"
+    "c3bed74cb539",
+    "292c9fc89718",
+    "59b6c2bf62d1",
+    "b89f8a56faf4",
+    "cb0e0f6b6cad",
+    "2d4ebea29dd8",
+    "4f59c413b249",
+    "019355794541",
+    "279a6c81eceb",
+    "aeaed98e10c6",
+    "7659f718ec47",
+    "516bd1a0327e",
+    "7192f6ad8c3e",
+    "1ddc2211d8bf",
+    "468a7a1837e1",
+    "60d2b7a8c344",
+    "e6c98ee0c9ed",
+    "7c39e460a868",
+    "f2d03e3144c6",
+    "ce3d254414ef",
+    "6c1d43bf4c98",
+    "7768d375f680",
+    "ef8c4c089c5b",
+    "3f6b77d52862",
+    "d5c01e59d68b",
+    "c358b50be254",
+    "e111f203f930",
+    "78897666b736",
+    "2b87b3ef3daa",
+    "29335c5019df",
+    "d27ede644645",
+    "31a0a8971be0",
+    "bfdf00f0f36a",
+    "904bd5207d58",
+    "cef124eba97f",
+    "2c6414f1163f",
+    "dd8748fa090c",
+    "715a0d5ff620",
+    "9d6e5e437949",
+    "04221b6c51dd",
+    "1ce19296d5ae",
+    "0c61d5b1dc5f",
+    "8a616b62646e",
+    "3a19e88d3bb9"
    ]
   },
   "https://www.city.kobe.lg.jp/": {
@@ -199,7 +242,7 @@
    ]
   },
   "https://www.city.himeji.lg.jp/sitemap.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.city.akashi.lg.jp/shise/koho/oshirase/index.html": {
@@ -375,11 +418,27 @@
     "9a12074934d3",
     "640a2af8ab95",
     "b7e1300802a7",
-    "df0419404ac5"
+    "df0419404ac5",
+    "d8833c460459",
+    "cf3f739575e4",
+    "cbeb4339b713",
+    "fed53b3c0a2a",
+    "24532516e762",
+    "198a2a2fde31",
+    "783093ac818c",
+    "07046a0e4f75",
+    "172f4bc899fd",
+    "e61dbe46d0db",
+    "482d1435a299",
+    "1a0e77d3d06a",
+    "8223281f1cff",
+    "26e9edabb0b3",
+    "5795c01be667",
+    "ca15f989b513"
    ]
   },
   "https://www.city.sumoto.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.city.toyooka.lg.jp/": {
@@ -543,19 +602,34 @@
     "37352e6e2bfc",
     "500247533006",
     "e3cd3d35a97a",
-    "ea96e83f668c"
+    "ea96e83f668c",
+    "28e49953a2d6",
+    "6e76849d73f8",
+    "0aef75539d70",
+    "2b46fef9f63b",
+    "8efde15da0d8",
+    "035acc94e0f8",
+    "ed720010aba9",
+    "9fa14831d4af",
+    "2817e636cd10",
+    "d3ea50c4abd2",
+    "34c618a699dd",
+    "d54bfe80e910",
+    "2df9ee169749",
+    "3db3539b32ba",
+    "eb1bb5545cba"
    ]
   },
   "https://www.city.minamiawaji.hyogo.jp/sitemap_index.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.city.awaji.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.city.tatsuno.lg.jp/sitemap.xml": {
-   "lastmod": "2026-11-26",
+   "lastmod": "2026-12-01",
    "seen": []
   },
   "https://www.town.harima.lg.jp/shinchaku/index.html": {
@@ -682,11 +756,38 @@
     "29a02697df52",
     "246563f1e380",
     "6175b26c4c63",
-    "72916f9b87c0"
+    "72916f9b87c0",
+    "71170fe70362",
+    "c2e2872871cc",
+    "b82d5cbec84d",
+    "0a78196f6b61",
+    "6195cea9b93f",
+    "4ac011722136",
+    "7c61609ae5e1",
+    "abf2f6c5fe6c",
+    "e7f7b15b5330",
+    "e698599fb690",
+    "b8d8800069f2",
+    "4339fb50f17e",
+    "7d3421826a32",
+    "8461d01c75e7",
+    "1b20af55e23d",
+    "4045f1f9ffc9",
+    "c8567ef04daa",
+    "5d4148a784f7",
+    "c776db024680",
+    "a0cc10f949f1",
+    "d6c2ab46a163",
+    "1ea2684623e7",
+    "001d1e1cf745",
+    "663f6beca175",
+    "d48b669623b5",
+    "10ef1506320e",
+    "1c7b930e9913"
    ]
   },
   "https://www.town.mikata-kami.lg.jp/sitemap.xml": {
-   "lastmod": "2026-11-25",
+   "lastmod": "2026-11-30",
    "seen": []
   },
   "https://www.town.shinonsen.hyogo.jp/": {
@@ -818,7 +919,14 @@
     "3c85a5fcefc6",
     "c76860d62d35",
     "55ee1fc3d1bd",
-    "d6f1f14e0cd0"
+    "d6f1f14e0cd0",
+    "94716ce8af06",
+    "a3d356812cc7",
+    "001f55fecce1",
+    "66f67a2d8ad9",
+    "f8e29b3c1f79",
+    "5aecff015afe",
+    "69657591c6e9"
    ]
   }
  }
