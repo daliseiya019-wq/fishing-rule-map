@@ -1,7 +1,7 @@
 {
  "sources": {
   "https://www.city.kochi.kochi.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.city.muroto.kochi.jp/": {
@@ -112,7 +112,18 @@
     "237dd2caabf1",
     "85e04cb431c9",
     "0ddf46694037",
-    "9d205d20b8a0"
+    "9d205d20b8a0",
+    "c2c3114a2d06",
+    "14101772856e",
+    "a74875277c37",
+    "ddc927ee45ee",
+    "578e629f3995",
+    "34454d70cafb",
+    "002d9f358524",
+    "236bcfb4dbe4",
+    "876dda76c29b",
+    "c42f0c3fb97e",
+    "94d940ff256b"
    ]
   },
   "https://www.city.nankoku.lg.jp/": {
@@ -194,7 +205,14 @@
     "363b383bd345",
     "b88629706461",
     "e976b9648c87",
-    "cbf0254e3396"
+    "cbf0254e3396",
+    "599c9a9eff8e",
+    "3d30290f3de7",
+    "c6d2fa8440a5",
+    "d43af5731f12",
+    "60178b2c5f61",
+    "847914da3349",
+    "9082066e6279"
    ]
   },
   "https://www.city.tosa.lg.jp/": {
@@ -291,7 +309,13 @@
     "ab279be3e96b",
     "407c50bc399a",
     "d2e70cff2655",
-    "b7d778579643"
+    "b7d778579643",
+    "a58ef48b6b0c",
+    "eff2bba04c66",
+    "fa58266e77ed",
+    "b9ce26edad22",
+    "db7e34157615",
+    "3bd511a6bfa9"
    ]
   },
   "https://www.city.susaki.lg.jp/": {
@@ -397,7 +421,13 @@
     "0f8c8243a393",
     "14bdfabc5c64",
     "7766281ce5cc",
-    "c3aedc17121f"
+    "c3aedc17121f",
+    "4594bc208b6e",
+    "bda16af38100",
+    "cf3e2d5eae67",
+    "c22316945541",
+    "a6d8f7a8133a",
+    "40775ca38ee9"
    ]
   },
   "https://www.city.sukumo.kochi.jp/": {
@@ -430,7 +460,7 @@
    ]
   },
   "https://www.city.shimanto.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.city.kochi-konan.lg.jp/news_list.html": {
@@ -649,7 +679,11 @@
     "691f97a87191",
     "f967455321ca",
     "52bf0da98356",
-    "422a8f8e6db8"
+    "422a8f8e6db8",
+    "cbd4373d172f",
+    "5a1541daae93",
+    "482858c47dca",
+    "f64f92d5076a"
    ]
   },
   "https://www.town.otsuki.kochi.jp/": {
@@ -799,7 +833,13 @@
     "11c44e8a93d8",
     "f3b5908f892a",
     "c9e6ca39d463",
-    "bfbf9ea3895d"
+    "bfbf9ea3895d",
+    "defeed99e1c4",
+    "d59116d174dd",
+    "0523ef6df130",
+    "6571d73561a0",
+    "0c66d51269b5",
+    "64c947b3a8ce"
    ]
   }
  }

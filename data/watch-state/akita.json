@@ -1,7 +1,7 @@
 {
  "sources": {
   "http://www.pref.akita.lg.jp/api/sitemap.xml": {
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-08",
    "seen": [
     "d1a0d874d12f"
    ]
@@ -123,7 +123,22 @@
     "71b7d1f27372",
     "13688725ca31",
     "c7a2dcc3a22a",
-    "1d5a7bbec030"
+    "1d5a7bbec030",
+    "a720f215351f",
+    "b4d348be0156",
+    "c17d6e87d27f",
+    "93d25c5684c5",
+    "dda4389eb6b6",
+    "1475af2b9e69",
+    "ce250595019f",
+    "2ec748397a3c",
+    "396974c4bba1",
+    "40020487bc62",
+    "a90529da9291",
+    "0faf41b2cb05",
+    "f1884d738e7f",
+    "cb59b85d1003",
+    "220ac75fec8a"
    ]
   },
   "https://www.city.katagami.lg.jp/": {
@@ -159,15 +174,18 @@
     "82413a0dac54",
     "8cf0742e287d",
     "6d494904be72",
-    "eeeeba3dc131"
+    "eeeeba3dc131",
+    "918e082b2b58",
+    "6ed722cdfc41",
+    "c8c970e49c41"
    ]
   },
   "https://www.city.nikaho.akita.jp/sitemap.xml": {
-   "lastmod": "2026-10-26",
+   "lastmod": "2026-12-02",
    "seen": []
   },
   "https://www.town.happo.lg.jp/api/sitemap.xml": {
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-07",
    "seen": [
     "807c0b75a307"
    ]

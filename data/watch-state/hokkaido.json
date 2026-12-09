@@ -88,11 +88,52 @@
     "424f3aa04939",
     "c19e055ff9b1",
     "d4a4c99fdcf3",
-    "181578f81ed3"
+    "181578f81ed3",
+    "b6efad31fc0a",
+    "ff7f9f0df769",
+    "9f176f3da883",
+    "0f0ba324b82c",
+    "9e3ea8ae47e5",
+    "7ed961ae6cad",
+    "f447a85b2cc4",
+    "ed29e16a2398",
+    "c6aeaeee3752",
+    "0a4e493a9497",
+    "15e31480ff92",
+    "daa921bf34da",
+    "8c7d6a743c41",
+    "9f674913a384",
+    "a2f8def58baf",
+    "b23458d4d014",
+    "e2171a3ce0a4",
+    "5b4b2eeeebb3",
+    "0c55742de4a4",
+    "9e7e3395c648",
+    "68b3d98d8daf",
+    "260e8a1c063a",
+    "57b598bf3c88",
+    "f57cc0a140a6",
+    "c6a32257848d",
+    "8adb9f458af1",
+    "26fa09f95573",
+    "a1ba8254b599",
+    "4911398706cd",
+    "60136c9bc79f",
+    "a246a82ea82a",
+    "a621e42a9e08",
+    "2aac32bc8da1",
+    "95ef37be6d9c",
+    "dc3764871f65",
+    "c7471a3788cd",
+    "93f420ae68b7",
+    "241ee8bb1a28",
+    "0a0d51349c61",
+    "156e23c7e081",
+    "99fe864a24ec"
    ]
   },
   "https://www.city.hakodate.hokkaido.jp/sitemap.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.city.otaru.lg.jp/categories/kubun/chumoku/index.rss": {
@@ -116,11 +157,14 @@
     "2e59711ab44b",
     "803f2451840c",
     "c46b8adb21c7",
-    "aef1e0755f9f"
+    "aef1e0755f9f",
+    "493d38ab2bd7",
+    "7c9cd379a5dc",
+    "fc77919f8b26"
    ]
   },
   "https://www.city.muroran.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.city.kushiro.lg.jp/newslist.html": {
@@ -333,7 +377,31 @@
     "7689becd6561",
     "0c729c5cdb37",
     "96927f431b82",
-    "9dc648cfe6ef"
+    "9dc648cfe6ef",
+    "e510466371bb",
+    "4f03af00c910",
+    "7b1a98733f87",
+    "0490cf37eefe",
+    "58c1c4ac7440",
+    "cd9d690ee799",
+    "2b01653ae64b",
+    "f928d9ca3746",
+    "7b61f8eb8715",
+    "3ebd0c5fdf2a",
+    "a60133a4dbbc",
+    "60d32764c3fc",
+    "7793d85e828a",
+    "c8db7ff209d7",
+    "d6e1ec559332",
+    "eb623dc80fbd",
+    "e1c4f9323198",
+    "ea48f7a31a3d",
+    "4e9770e2bf56",
+    "1b4e109309cc",
+    "3b55b391a3b7",
+    "4bfa0d4e4ff2",
+    "e80f2f15e691",
+    "09e71e4f3e9a"
    ]
   },
   "https://www.city.kitami.lg.jp/": {
@@ -346,7 +414,7 @@
    ]
   },
   "https://www.city.abashiri.hokkaido.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.e-rumoi.jp/": {
@@ -357,7 +425,7 @@
    ]
   },
   "https://www.city.wakkanai.hokkaido.jp/sitemap.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": [
     "0e61628d549c",
     "43346449c925",
@@ -383,15 +451,17 @@
     "28ed8bf38ea2",
     "1ed2c3df6d90",
     "2bc7c7abaf6c",
-    "2f0265374d74"
+    "2f0265374d74",
+    "827677fbe498",
+    "e7ed69c8badc"
    ]
   },
   "https://www.city.noboribetsu.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.city.date.hokkaido.jp/hotnews/sitemap_for_robot.php": {
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-08",
    "seen": []
   },
   "https://www.city.ishikari.hokkaido.jp/news.rss": {
@@ -419,7 +489,10 @@
     "071178bf15c6",
     "b8dbab8c1346",
     "48ee436d7943",
-    "454fcccda01c"
+    "454fcccda01c",
+    "3195f6d9a79f",
+    "6fef573c9371",
+    "5c42967b1a06"
    ]
   },
   "https://www.city.hokuto.hokkaido.jp/topics/rss.xml": {
@@ -527,11 +600,15 @@
     "296fd1be648c",
     "4c97a23cc1ba",
     "f32dad3550e1",
-    "27dd57615452"
+    "27dd57615452",
+    "62d249f9273e",
+    "5e0d18ace7eb",
+    "744fabd2bc99",
+    "0bd94573ce57"
    ]
   },
   "https://www.town.matsumae.hokkaido.jp/hotnews/sitemap_for_robot.php": {
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-08",
    "seen": []
   },
   "https://www.town.fukushima.hokkaido.jp/": {
@@ -549,7 +626,13 @@
     "50e13d900b1d",
     "e8fb86468f4a",
     "bcf49a97e526",
-    "0286e6077ed7"
+    "0286e6077ed7",
+    "16d36fd83dae",
+    "8aaf21f3cb16",
+    "4c2daf816701",
+    "e16bfc327034",
+    "73d01f75a99e",
+    "13c30c081972"
    ]
   },
   "https://www.town.shiriuchi.hokkaido.jp/rss/whatsnew.rdf": {
@@ -1433,11 +1516,13 @@
     "986ba936260d",
     "08cd6e3c309b",
     "38e4815b43e5",
-    "80aff7eec2e7"
+    "80aff7eec2e7",
+    "0edc406ee60e",
+    "11b1635f0b6e"
    ]
   },
   "https://www.town.shikabe.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-07",
    "seen": []
   },
   "https://www.town.hokkaido-mori.lg.jp/news.html": {
@@ -1458,11 +1543,11 @@
    ]
   },
   "https://www.town.yakumo.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.town.oshamambe.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.hokkaido-esashi.jp/modules/topics/index.html": {
@@ -1495,7 +1580,8 @@
     "e7495437c0b4",
     "ca75e6266f5d",
     "2d3b49f5fcd2",
-    "e4df8351ca16"
+    "e4df8351ca16",
+    "7cd84e08bd1d"
    ]
   },
   "https://www.town.otobe.lg.jp/rss.xml": {
@@ -1521,7 +1607,8 @@
     "5dde357b6446",
     "3c52786d0b0f",
     "e1198d6272d7",
-    "926c29397e09"
+    "926c29397e09",
+    "dcb4425433d2"
    ]
   },
   "https://www.town.okushiri.lg.jp/hotnews/rss.rdf": {
@@ -1549,7 +1636,10 @@
     "f8a2172ab3df",
     "cff7d0d29137",
     "52bbc6625c10",
-    "f08dac9c7fc6"
+    "f08dac9c7fc6",
+    "56bbc7e5ffc7",
+    "1ed3dc568726",
+    "51dfe8eb926a"
    ]
   },
   "https://www.town.setana.lg.jp/news/": {
@@ -1618,7 +1708,8 @@
     "2c9209d53901",
     "fb2a1c425e97",
     "9f85e3c1aa25",
-    "24a1d900ddb1"
+    "24a1d900ddb1",
+    "ca2f1a84637a"
    ]
   },
   "https://www.vill.shimamaki.lg.jp/": {
@@ -1666,7 +1757,9 @@
     "213ca09f6b49",
     "ee416300ab4c",
     "01fa567d46a4",
-    "26f534f22711"
+    "26f534f22711",
+    "4628b81f53c7",
+    "d5b7974e47c2"
    ]
   },
   "https://www.town.rankoshi.hokkaido.jp/": {
@@ -1683,7 +1776,7 @@
    ]
   },
   "https://www.town.iwanai.hokkaido.jp/wp-sitemap.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-07",
    "seen": [
     "6161005c6e9b",
     "8c7e44b51e9f",
@@ -2215,7 +2308,8 @@
     "24292b9c95cf",
     "c89f23839db4",
     "1cefd2c72d49",
-    "5ca4d63b4261"
+    "5ca4d63b4261",
+    "9d80c4ba83a3"
    ]
   },
   "https://www.town.shakotan.lg.jp/feed.xml": {
@@ -2241,7 +2335,9 @@
     "bd6585275785",
     "eaf8d201b6c9",
     "eca33130ccb6",
-    "7c221ff1b4a4"
+    "7c221ff1b4a4",
+    "7e2f26aacacb",
+    "dfd366410539"
    ]
   },
   "https://www.town.furubira.lg.jp/": {
@@ -2278,7 +2374,9 @@
     "b5c0a96c7709",
     "0dfb637d21bd",
     "e4b6ca0172e0",
-    "105d4a238653"
+    "105d4a238653",
+    "4cec40ee2bdd",
+    "2c6e01024462"
    ]
   },
   "https://www.town.yoichi.hokkaido.jp/new/index.html": {
@@ -2346,7 +2444,9 @@
     "abc4ca98f629",
     "dda436f06b1e",
     "cf4ef378119d",
-    "ea977efd5735"
+    "ea977efd5735",
+    "0eff46d422c0",
+    "d468deb28ced"
    ]
   },
   "https://www.town.mashike.hokkaido.jp/newsroom/index.html": {
@@ -2427,7 +2527,11 @@
     "6b71a26dedf0",
     "19c53d61cde0",
     "020dbc4cd3a6",
-    "840620b8530e"
+    "840620b8530e",
+    "d482fa5c622c",
+    "a6634e3935de",
+    "c1b18c5c235b",
+    "f69206656f8c"
    ]
   },
   "https://www.town.obira.hokkaido.jp/hotnews/rss.rdf": {
@@ -2444,7 +2548,13 @@
     "9282b86000e8",
     "871203835d1a",
     "70d1e2391906",
-    "351a1b2bb380"
+    "351a1b2bb380",
+    "f53de6558f75",
+    "747071ea461d",
+    "963116d8ae2c",
+    "08525b635bed",
+    "ee643d4c5fce",
+    "12a7058228b2"
    ]
   },
   "http://www.town.tomamae.lg.jp/": {
@@ -2523,7 +2633,8 @@
     "8d0cef2c3296",
     "24d56410f102",
     "3ecd282c62b9",
-    "b0bc59e4787a"
+    "b0bc59e4787a",
+    "0f3427c667b8"
    ]
   },
   "https://www.town.haboro.lg.jp/rss/feed.rss": {
@@ -2545,11 +2656,16 @@
     "1d552d041908",
     "8fee37b51cfe",
     "245e4b12be83",
-    "7b8d05fbccb0"
+    "7b8d05fbccb0",
+    "7692dd47eda3",
+    "c09350995585",
+    "0cdb7afede3a",
+    "93e3f6cf5885",
+    "c74e807e95a8"
    ]
   },
   "http://www.vill.shosanbetsu.lg.jp/sitemap.xml": {
-   "lastmod": "2026-11-30",
+   "lastmod": "2026-12-07",
    "seen": []
   },
   "https://www.town.embetsu.hokkaido.jp/c90/rss.xml": {
@@ -2619,7 +2735,10 @@
     "dd65c5bbdcb4",
     "d3fbaed44108",
     "66f1f221aac3",
-    "96e6820ed685"
+    "96e6820ed685",
+    "a4be57051931",
+    "1ec206fa97bc",
+    "d0b83bf244dd"
    ]
   },
   "http://www.town.hamatonbetsu.hokkaido.jp/": {
@@ -2711,7 +2830,8 @@
     "5bd06a31c29f",
     "97b5e805cf07",
     "8c7899a197b0",
-    "845e5acdd717"
+    "845e5acdd717",
+    "42f3d956c97c"
    ]
   },
   "https://www.town.toyotomi.hokkaido.jp/rss.xml": {
@@ -2740,7 +2860,10 @@
     "8f6468c0e142",
     "848d4f242585",
     "65b35d278a9c",
-    "b3faaa2963cb"
+    "b3faaa2963cb",
+    "f560670ea10d",
+    "0c8b44847fe9",
+    "4159f214fb2e"
    ]
   },
   "https://www.town.rebun.hokkaido.jp/hotnews/rss.rdf": {
@@ -2756,7 +2879,8 @@
     "f66409e61ebf",
     "dc67a2aff987",
     "97a3ad370a62",
-    "d37ee15d8a68"
+    "d37ee15d8a68",
+    "bd2819f40ddd"
    ]
   },
   "https://www.town.rishirifuji.hokkaido.jp/": {
@@ -2835,7 +2959,9 @@
     "96ebda01537e",
     "3143d0e71c78",
     "24c353bbc6e1",
-    "297360ffa053"
+    "297360ffa053",
+    "d64a56b21074",
+    "0b35663c95a1"
    ]
   },
   "https://www.town.yubetsu.lg.jp/": {
@@ -2867,7 +2993,8 @@
     "5c9e0e80aeb5",
     "564051025efa",
     "965ea50d2c3d",
-    "c2fa9a545686"
+    "c2fa9a545686",
+    "d96614a28e3f"
    ]
   },
   "https://www.town.okoppe.lg.jp/cms/rss.xml": {
@@ -2900,11 +3027,17 @@
     "c75cb5023739",
     "e9b14e89139a",
     "9b10dc052ac4",
-    "79483e435966"
+    "79483e435966",
+    "30e7016ab1ff",
+    "2c715430dec0",
+    "111fbbc65098",
+    "685679ce2bfb",
+    "4913bb7d95b5",
+    "8974508bf860"
    ]
   },
   "https://www.town.oumu.hokkaido.jp/sitemap.xml": {
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-07",
    "seen": []
   },
   "https://www.town.toyoura.hokkaido.jp/hotnews/rss.rdf": {
@@ -2929,7 +3062,13 @@
     "c874feff1137",
     "8c3696462eb6",
     "48e6d9d67c6a",
-    "a20a7b7adcbd"
+    "a20a7b7adcbd",
+    "37667f5965a8",
+    "d475f80e9b5b",
+    "eebc2651cb87",
+    "ae68fd6ec0c0",
+    "799c721293ff",
+    "d2d935d468d1"
    ]
   },
   "http://www.town.toyako.hokkaido.jp/topics/osirase/4743": {
@@ -3080,11 +3219,19 @@
     "a5ca0b8e2056",
     "42face7893e1",
     "46966f36ccaf",
-    "3ac2bbf3984b"
+    "3ac2bbf3984b",
+    "724bbb624e90",
+    "d1346443fb30",
+    "99a5c6c4a08f",
+    "5dabc6240f42",
+    "ad99b2679139",
+    "e45d1fe47802",
+    "49cc57ac527e",
+    "6088a0935484"
    ]
   },
   "https://www.town.hidaka.hokkaido.jp/sitemap.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.niikappu.jp/info/index.html": {
@@ -3921,11 +4068,12 @@
     "d26737854fb6",
     "ec3e7685df38",
     "6a3a5ff2d8e8",
-    "cd94d1ab2ae9"
+    "cd94d1ab2ae9",
+    "2ef7b8326853"
    ]
   },
   "https://www.town.urakawa.hokkaido.jp/sitemap.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "http://www.samani.jp/": {
@@ -4005,7 +4153,12 @@
     "bc5066089ee9",
     "90606bb662b0",
     "3838a40bfa0b",
-    "59d239ab372a"
+    "59d239ab372a",
+    "1bd72262cf15",
+    "31ca7d57a28f",
+    "3b8a3d45a1ec",
+    "0c0c2d57e535",
+    "0595f6de00b2"
    ]
   },
   "https://www.town.erimo.lg.jp/rss.xml": {
@@ -4026,7 +4179,8 @@
     "a96fff22e998",
     "9aa092ded460",
     "ea87bf781810",
-    "ee394400004e"
+    "ee394400004e",
+    "f2d6a1b5be73"
    ]
   },
   "https://www.shinhidaka-hokkaido.jp/hotnews/rss.rdf": {
@@ -4047,11 +4201,15 @@
     "355440d6aeb8",
     "19f03a764189",
     "41e6642d5388",
-    "8f124f9cac15"
+    "8f124f9cac15",
+    "1f562c303406",
+    "e4ddc65225b6",
+    "dc748604076f",
+    "857fd7f49e52"
    ]
   },
   "https://www.town.taiki.hokkaido.jp/sitemap.xml": {
-   "lastmod": "2026-11-28",
+   "lastmod": "2026-12-03",
    "seen": []
   },
   "https://www.town.hiroo.lg.jp/": {
@@ -4163,15 +4321,20 @@
     "36891efc96c5",
     "5f7b667f4c3a",
     "761d91ddc532",
-    "3dac2f364f37"
+    "3dac2f364f37",
+    "3dcadba55d05",
+    "e23554f6ab73",
+    "f0f5827e4fab",
+    "0760b93b194a",
+    "d7a2a1e017cc"
    ]
   },
   "https://www.toyokoro.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.urahoro.jp/sitemap.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "http://www.town.kushiro.lg.jp/": {
@@ -4255,7 +4418,16 @@
     "6aee705fc437",
     "3fee5caa3ae8",
     "0a741edcb54b",
-    "d7d34427ed68"
+    "d7d34427ed68",
+    "73b2dabf85ba",
+    "c1c60015b1f0",
+    "e2482c5d0eeb",
+    "9847b4222926",
+    "60f219814a89",
+    "8ed849bd6d6f",
+    "5f3fdf48ddc6",
+    "378f6ee3dd0b",
+    "30918072be48"
    ]
   },
   "https://www.akkeshi-town.jp/oshirase/4369/": {
@@ -4417,7 +4589,27 @@
     "ad4dbe8c0390",
     "ae102a4315b6",
     "3e1da4a47ef2",
-    "6ccd0c68d1ca"
+    "6ccd0c68d1ca",
+    "204deac0d128",
+    "ad6895b85a2c",
+    "30d6ae4a407f",
+    "0aab4a76bdea",
+    "1bb316d621f5",
+    "dab6ebf73235",
+    "73008256a604",
+    "a3d785bdf90d",
+    "12795c64db3e",
+    "5edb3747704c",
+    "ae4d17938aef",
+    "9c7b7a98a423",
+    "e61005bc2785",
+    "e67bdb05cc11",
+    "3d994d5509f4",
+    "596556394942",
+    "6f19b3c0678a",
+    "2b4db0cc3a36",
+    "3ea3a40bd621",
+    "49fe2923db72"
    ]
   },
   "https://www.townhamanaka.jp/rss/feed.rss": {
@@ -4442,7 +4634,18 @@
     "76963ab850a9",
     "e52a0551caa7",
     "60b1b164df73",
-    "99f48163c631"
+    "99f48163c631",
+    "9bb003a5c10c",
+    "885ed9f11339",
+    "95346144fb86",
+    "6d883fd51982",
+    "7593f1eecff8",
+    "3f4886339623",
+    "2914ab4c2833",
+    "95a218d029ba",
+    "bdd11ed49065",
+    "d5cc47a435a9",
+    "a85d0c784ed7"
    ]
   },
   "https://www.town.shiranuka.lg.jp/rss.xml": {
@@ -4461,7 +4664,8 @@
     "8e45749091cd",
     "5f3b47b5a3d2",
     "b6b418115af6",
-    "123a87bd5b38"
+    "123a87bd5b38",
+    "22019a373e40"
    ]
   },
   "https://betsukai.jp/oshirase/7696/": {
@@ -4557,7 +4761,7 @@
    ]
   },
   "https://www.shibetsutown.jp/sitemap.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.rausu-town.jp/": {

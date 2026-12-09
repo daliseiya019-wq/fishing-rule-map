@@ -132,7 +132,37 @@
     "6b3374c8aaf3",
     "186aa4522fdf",
     "e0b630d40b64",
-    "7984d7486bec"
+    "7984d7486bec",
+    "3b38f9e9907e",
+    "7c1f48ae950c",
+    "d0093f750128",
+    "a7da0c553a81",
+    "b8f51443040c",
+    "27e40bc9aad5",
+    "43e1955a2300",
+    "bb5ad66f7196",
+    "4ff540b7370d",
+    "fc2719556ba9",
+    "63b31a922394",
+    "d10806449eb0",
+    "4c1b4ef0c5c1",
+    "30f4974db69d",
+    "5a497758d21b",
+    "8fe0ad22f08b",
+    "eb0ff7e9c945",
+    "563910d3acab",
+    "b490e8989220",
+    "838c81f8460f",
+    "e3bc01a7b5f1",
+    "907948b13099",
+    "809713ccba43",
+    "b1a402367ce4",
+    "e01ce1cb23e2",
+    "6d200708f568",
+    "65ef39bc3031",
+    "7378f16c4014",
+    "d202a610000c",
+    "4e11626fb8f2"
    ]
   },
   "https://www.city.naruto.lg.jp/sitemap.xml": {
@@ -152,7 +182,7 @@
    ]
   },
   "https://www.city.anan.tokushima.jp/sitemap.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-08",
    "seen": [
     "7a63d9fd5dee",
     "325b12d99ca1",
@@ -161,7 +191,7 @@
    ]
   },
   "https://www.town.tokushima-mugi.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": [
     "b36d13759638",
     "bd32754cfa71",
@@ -213,11 +243,13 @@
     "d09a0b9467c0",
     "709c11e88cfd",
     "7f2ea329dbfd",
-    "7bef3865105a"
+    "7bef3865105a",
+    "6c6c1d1e4fad",
+    "53aaa074cb0c"
    ]
   },
   "https://www.town.kaiyo.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-09",
    "seen": [
     "841889c42e24",
     "fb6efcf3a7b5",
@@ -235,7 +267,7 @@
    ]
   },
   "https://www.town.matsushige.tokushima.jp/sitemap.xml": {
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-09",
    "seen": []
   }
  }

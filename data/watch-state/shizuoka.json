@@ -143,7 +143,22 @@
     "58980a8fd47e",
     "1e4556355b87",
     "3d464b59a341",
-    "264ab7f3af42"
+    "264ab7f3af42",
+    "df65f8872c8e",
+    "0a47697e7dd5",
+    "3abd1a16e3ca",
+    "989e4eedeb02",
+    "12bbd76b5cb0",
+    "00ca2cd4bd72",
+    "1e56025c5a25",
+    "62bedd22feb2",
+    "1b29251a3e96",
+    "5862f57cfe80",
+    "e455248ca8f3",
+    "7a08e44f7849",
+    "b020a0742927",
+    "d948e83f2c11",
+    "f4fa29410f9c"
    ]
   },
   "https://www.city.shizuoka.lg.jp/oshirase.xml": {
@@ -201,7 +216,9 @@
     "12b41a063dc5",
     "014a7365e277",
     "7631cb245192",
-    "3af5e1d6211c"
+    "3af5e1d6211c",
+    "db31dddc326b",
+    "b7cfd1bff0e5"
    ]
   },
   "https://www.city.hamamatsu.shizuoka.jp/oshirase/index.html": {
@@ -309,7 +326,15 @@
     "14fc06fb9cb5",
     "2e01220587fd",
     "68c924627663",
-    "3227c0db918e"
+    "3227c0db918e",
+    "669301e7678c",
+    "4b635c3cb254",
+    "a6ba8559bb92",
+    "3aaed103cae5",
+    "ca5269d0e550",
+    "22061b691ddd",
+    "6366bf65e4ba",
+    "3832b47455c3"
    ]
   },
   "https://www.city.numazu.shizuoka.jp/sitemap.xml": {
@@ -324,7 +349,7 @@
    ]
   },
   "https://www.city.ito.shizuoka.jp/sitemap.xml": {
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-08",
    "seen": []
   },
   "https://www.city.iwata.shizuoka.jp/news.rss": {
@@ -371,7 +396,17 @@
     "c967568c1846",
     "7ee0d31f51fe",
     "77acb2989ad7",
-    "ccf549c8b973"
+    "ccf549c8b973",
+    "70e5365751dc",
+    "bc6a506962ee",
+    "981caeca99bb",
+    "ecf910c20190",
+    "1155ebdb9421",
+    "fa94c6cd521d",
+    "07910665ded5",
+    "e09ff50aa919",
+    "6f8c88dbecef",
+    "d2cfb3800cf7"
    ]
   },
   "https://www.city.yaizu.lg.jp/": {
@@ -387,11 +422,11 @@
    ]
   },
   "https://www.city.shimoda.shizuoka.jp/sitemap.xml": {
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.city.kosai.shizuoka.jp/sitemap.xml": {
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-07",
    "seen": []
   },
   "https://www.city.izu.shizuoka.jp/sitemap.xml": {
@@ -399,7 +434,7 @@
    "seen": []
   },
   "https://www.city.makinohara.shizuoka.jp/sitemap01.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.town.higashiizu.lg.jp/": {
@@ -481,18 +516,19 @@
     "d41bac500e7b",
     "da16ee0deb3c",
     "fa555555de98",
-    "5cf7cbb77f4f"
+    "5cf7cbb77f4f",
+    "cd93a9839554"
    ]
   },
   "https://www.town.minamiizu.shizuoka.jp/sitemap.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": [
     "8a2825ec4fbf",
     "973ae2784034"
    ]
   },
   "https://www.town.matsuzaki.shizuoka.jp/sitemap.xml": {
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-07",
    "seen": []
   },
   "https://www.town.nishiizu.shizuoka.jp/": {
@@ -536,7 +572,10 @@
     "1b56ee1bc160",
     "2554b8d7d3e3",
     "077376b290b6",
-    "c3ac9d31e82a"
+    "c3ac9d31e82a",
+    "a957b21423f1",
+    "0dcae9b59202",
+    "c3f350faad86"
    ]
   }
  }

@@ -326,11 +326,68 @@
     "b5e9460e37fa",
     "779b957aa165",
     "6d311e38a6e2",
-    "456dab66660e"
+    "456dab66660e",
+    "40ee12d9f491",
+    "6e82032a6ef8",
+    "02bad4d3c031",
+    "7e44eb50fb2f",
+    "9f1af5f1aa55",
+    "de70b7de77d3",
+    "a89917bf25b9",
+    "bd806cf2be83",
+    "f38a6766fcad",
+    "9798636a4d40",
+    "cc0ffcd01c90",
+    "010aca56d7b2",
+    "ccc6574789d5",
+    "907519253600",
+    "3c8ca770900d",
+    "c04f68db31c3",
+    "08d05be81298",
+    "3bad7f598925",
+    "6c6349784bad",
+    "fbc9234964bf",
+    "5e03a2055ab2",
+    "9524110eed08",
+    "d6326af43ab5",
+    "8fe6b9247214",
+    "f921c87ea93e",
+    "d7e80f932997",
+    "433deb1d3c30",
+    "10d45735e50d",
+    "4eee69bfe1da",
+    "2284551993f9",
+    "5fd801534a13",
+    "6a738664f4b5",
+    "6e155cea54a5",
+    "6278a6dac57c",
+    "921af9221f56",
+    "31614ec6e688",
+    "05ec2a6ae145",
+    "97e7ed90253a",
+    "3e94e67f2fa1",
+    "11487a72ca7f",
+    "edf8ae896f4a",
+    "b93596b2c172",
+    "b2ca1b704665",
+    "8ec49915d6bd",
+    "7dc069efd0d3",
+    "dda9192130c5",
+    "d2182a96e081",
+    "9cd491067a00",
+    "c9095baaacf8",
+    "cd897f7e992b",
+    "2f1954d8ed50",
+    "976fc9e04515",
+    "b291728d8a4b",
+    "5d8d9240f4c1",
+    "b865b5b9a667",
+    "dad0bf479ed3",
+    "fbc4a30e31ae"
    ]
   },
   "https://www.city.tottori.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.city.yonago.lg.jp/services/rdf/rss10/1023.xml": {
@@ -346,7 +403,9 @@
     "0c579079c03b",
     "0dd444df3058",
     "e83ce971cd6d",
-    "c5a8b89a9572"
+    "c5a8b89a9572",
+    "82ae23dba7d0",
+    "ae93f7cce9b5"
    ]
   },
   "https://www.city.sakaiminato.lg.jp/rss/whatsnew.xml": {
@@ -486,7 +545,18 @@
     "ba03036aac2b",
     "260ecf4f76f8",
     "40fd0eac3386",
-    "35fe204791f7"
+    "35fe204791f7",
+    "74939cfc3d36",
+    "eea810fc9d93",
+    "306d6b2c0924",
+    "a5a1aa88c9d1",
+    "3625089992f3",
+    "eb5c4a450fad",
+    "bf29a188b3e5",
+    "18b94b64a01f",
+    "6292371d653a",
+    "1a501795a7d7",
+    "3559920a5a3f"
    ]
   },
   "https://www.iwami.gr.jp/services/rdf/rss10/4902.xml": {
@@ -500,15 +570,17 @@
     "b928c92adedc",
     "e488cb9e52aa",
     "3220faf22fad",
-    "66cc56add551"
+    "66cc56add551",
+    "36cf21ce34eb",
+    "3920fa9d6d2f"
    ]
   },
   "https://www.yurihama.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.daisen.jp/sitemap.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   }
  }

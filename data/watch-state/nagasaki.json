@@ -566,11 +566,45 @@
     "544a545249c8",
     "c970d84dd411",
     "9e0e867b8089",
-    "d60e074dc879"
+    "d60e074dc879",
+    "fad8b7e399c2",
+    "bdb74201c906",
+    "aa38566cf2b1",
+    "97f63f0d2857",
+    "ad41bc0603d6",
+    "2378521b96c2",
+    "df9691dca008",
+    "07cdc4d2ecc8",
+    "02d399e5d468",
+    "f59ffe487eac",
+    "e7edc22cf055",
+    "f70e31b1046c",
+    "e8a494ce0959",
+    "3629c072c534",
+    "76cf65f457e9",
+    "7c6f879e0df1",
+    "7730993fc92d",
+    "70f471ac3f20",
+    "5ff06a7355b0",
+    "5cbe22954dea",
+    "dfe184ae971a",
+    "79e5f662fe47",
+    "316715b62438",
+    "02ba82ac66eb",
+    "cd5d10c933f5",
+    "b8169cba6ccf",
+    "68254262a780",
+    "842d4d3e99cd",
+    "a86e3bcf4ea0",
+    "312f24296d6e",
+    "a861618d8bf2",
+    "25fc1f968a68",
+    "4f2871ba7348",
+    "e3b273421079"
    ]
   },
   "https://www.city.nagasaki.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.city.sasebo.lg.jp/": {
@@ -666,11 +700,25 @@
     "4e91b6a90884",
     "f56f855d106c",
     "87385c8114dc",
-    "fcce854f5fc5"
+    "fcce854f5fc5",
+    "4481dcfb5a4b",
+    "22d0ce274b10",
+    "f00d1fbed3ee",
+    "a224d50ec634",
+    "b8d52a410287",
+    "9c38342778c3",
+    "b212fb484ea4",
+    "092809ed8a12",
+    "21f53354d22b",
+    "23fc3c4c0935",
+    "bf21573024ff",
+    "62cfadd95445",
+    "bcb1528c65b0",
+    "cf320237e582"
    ]
   },
   "https://www.city.isahaya.nagasaki.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.city.omura.nagasaki.jp/shinchaku/index.html": {
@@ -768,7 +816,31 @@
     "6281eee95aab",
     "771e9c6c5c29",
     "7940ee302471",
-    "3c264dec0430"
+    "3c264dec0430",
+    "ff95b0d97f4c",
+    "d4bad860e911",
+    "7f9a269718f0",
+    "9b0eaf806dc0",
+    "05d9104ad71b",
+    "2fbbcfd0b82c",
+    "484eac35b3d1",
+    "f99d369f92df",
+    "f93332e14c46",
+    "c90dc641e9b2",
+    "f3237a207a15",
+    "cf9c53db1344",
+    "10c12d698f44",
+    "08c9f008b2e5",
+    "3e1d51b059e9",
+    "e2244e7c7bbd",
+    "346c4a20650c",
+    "cf7c68d0c07d",
+    "80fd669b4dad",
+    "c0d81e0cca2a",
+    "2f40bcd5339e",
+    "0c6676e563c9",
+    "e8782d52c842",
+    "51f2d14bce83"
    ]
   },
   "https://www.city-matsuura.jp/": {
@@ -824,7 +896,7 @@
    ]
   },
   "https://www.city.iki.nagasaki.jp/sitemap.xml": {
-   "lastmod": "2026-11-30",
+   "lastmod": "2026-12-07",
    "seen": []
   },
   "https://www.city.goto.nagasaki.jp/news.rss": {
@@ -866,7 +938,21 @@
     "7101cfaf8a2a",
     "ef11c6ea3fb3",
     "5084ad2348ec",
-    "05522bcc973b"
+    "05522bcc973b",
+    "ae29e9fab68a",
+    "be0740a0a949",
+    "940d4a4fcca2",
+    "5d07b37dd7ed",
+    "e759fbac8bb6",
+    "3a3851327c06",
+    "9870339ba00e",
+    "4ee77f3a0a33",
+    "48efe673fe2f",
+    "b9517a17e7c5",
+    "4d5509550caa",
+    "76b990e9ec90",
+    "4f27d5669967",
+    "14e1b2fb1209"
    ]
   },
   "https://www.city.saikai.nagasaki.jp/news_list.html": {
@@ -1180,7 +1266,11 @@
     "fd45293d7c80",
     "aac49848b1a9",
     "d0b0f82bda91",
-    "99242d72f2bf"
+    "99242d72f2bf",
+    "8b51248898b3",
+    "ac0db5be7ff3",
+    "276797f26e25",
+    "e3a0d6bc1792"
    ]
   },
   "https://www.city.minamishimabara.lg.jp/": {
@@ -1195,15 +1285,15 @@
    ]
   },
   "https://www.town.togitsu.nagasaki.jp/sitemap.xml": {
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-04",
    "seen": []
   },
   "https://www.town.higashisonogi.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-07",
    "seen": []
   },
   "https://www.kawatana.jp/sitemap.xml": {
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-09",
    "seen": [
     "d0fb4074d304",
     "0c0eb808140d",
@@ -1239,7 +1329,7 @@
    ]
   },
   "https://official.shinkamigoto.net/sitemap.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": [
     "9359b9457425",
     "26b31599f73e",

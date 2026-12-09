@@ -323,15 +323,20 @@
     "708b0a83cbd6",
     "0078f3f56b08",
     "3ce47721eb27",
-    "e4a045b6e50f"
+    "e4a045b6e50f",
+    "e7deef57eadc",
+    "d24a2d0fa05c",
+    "06456d2c90d9",
+    "99276db73b74",
+    "450efa4eae11"
    ]
   },
   "https://www.city.saga.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-08",
    "seen": []
   },
   "https://www.city.karatsu.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.city.imari.saga.jp/services/rdf/rss10/1052.xml": {
@@ -362,7 +367,17 @@
     "eace493ec6d3",
     "be1a886d485a",
     "21279ff56414",
-    "980757760906"
+    "980757760906",
+    "5f426aa16a32",
+    "a241c8255077",
+    "efe110e61c6a",
+    "d2e10db4b3b4",
+    "6a679255b899",
+    "e100c865b8b8",
+    "75e5c97d17fd",
+    "cb70257a45b7",
+    "69be6b7df239",
+    "52ca962308e3"
    ]
   },
   "https://www.city.saga-kashima.lg.jp/rss/rss_output.php": {
@@ -425,7 +440,7 @@
    ]
   },
   "http://www.town.genkai.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.town.shiroishi.lg.jp/rss/topics.xml": {
@@ -454,7 +469,14 @@
     "b9788c73a933",
     "12566570ba05",
     "f23a1147ce67",
-    "0c7f63d8ba3e"
+    "0c7f63d8ba3e",
+    "cf32bb30c6dc",
+    "6af0d82909f8",
+    "6ebca0434f87",
+    "dd3710b9d554",
+    "2348d4054cbc",
+    "cab1f82baba6",
+    "b04ed8489c0b"
    ]
   },
   "https://www.town.tara.lg.jp/rss/new.xml": {
@@ -484,7 +506,11 @@
     "8efc003d2abd",
     "8490cf46a37f",
     "9a89da27b703",
-    "ca1155931f4d"
+    "ca1155931f4d",
+    "7db3b90aa2cc",
+    "7d69b3ab983a",
+    "2faff4c16b4a",
+    "024fe9fc4483"
    ]
   }
  }

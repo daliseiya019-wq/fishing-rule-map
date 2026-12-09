@@ -82,7 +82,17 @@
     "868013a61b50",
     "a1f9464790e1",
     "0cf4c047c15f",
-    "a5d042cbb5bb"
+    "a5d042cbb5bb",
+    "c9f6937cb078",
+    "247141065535",
+    "b6b9c1b7b2b0",
+    "3b07d1da6768",
+    "113a3392ddc8",
+    "bb6b7e3aa07e",
+    "e5212d2126c9",
+    "a19a128ce051",
+    "5b579ea79d84",
+    "0f90de688380"
    ]
   },
   "https://www.city.uozu.toyama.jp/": {
@@ -203,7 +213,10 @@
     "2f5d48567633",
     "f270daab5f5e",
     "6450c2ba068e",
-    "4a75130b5f2b"
+    "4a75130b5f2b",
+    "d35b56d70d91",
+    "adfa9a6fe5b5",
+    "e6f07750dc52"
    ]
   },
   "https://www.city.himi.toyama.jp/": {
@@ -230,11 +243,12 @@
     "c41e4196af74",
     "77c273ddc491",
     "f93aea1943f2",
-    "3983836fc03d"
+    "3983836fc03d",
+    "a95827023003"
    ]
   },
   "https://www.city.namerikawa.toyama.jp/sitemap.xml": {
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.city.kurobe.toyama.jp/": {
@@ -246,11 +260,11 @@
    ]
   },
   "https://www.town.nyuzen.toyama.jp/sitemap.xml": {
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-08",
    "seen": []
   },
   "https://www.town.asahi.toyama.jp/sitemap.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-04",
    "seen": []
   }
  }

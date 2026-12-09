@@ -1,7 +1,7 @@
 {
  "sources": {
   "https://www.pref.hiroshima.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.city.hiroshima.lg.jp/newslist.html": {
@@ -173,11 +173,31 @@
     "3c14f52d46ae",
     "73bcb23dd316",
     "6f7ad7324aee",
-    "547e1d59feae"
+    "547e1d59feae",
+    "eb1858917c1e",
+    "822583e798f3",
+    "a792e85ad02b",
+    "2878bc22ad37",
+    "8d570c3ecf3f",
+    "b7addfa49178",
+    "c8413ed1430f",
+    "2a9935d9792f",
+    "d78807cf0093",
+    "47dea7fa90fe",
+    "cd30dede7b9e",
+    "cdb0a1a0c922",
+    "602630ce3b92",
+    "120773d3deab",
+    "2c8dacfa7967",
+    "7942ab32c1f6",
+    "badba0a3b63f",
+    "812e5d396c6a",
+    "19a93d93a247",
+    "66a3ac68f064"
    ]
   },
   "https://www.city.kure.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.city.takehara.lg.jp/news_list.html": {
@@ -207,27 +227,27 @@
    ]
   },
   "https://www.city.mihara.hiroshima.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.city.onomichi.hiroshima.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "http://www.city.fukuyama.hiroshima.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.city.otake.hiroshima.jp/sitemap.xml": {
-   "lastmod": "2026-11-24",
+   "lastmod": "2026-12-03",
    "seen": []
   },
   "https://www.city.higashihiroshima.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-08",
    "seen": []
   },
   "https://www.city.hatsukaichi.hiroshima.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.city.etajima.hiroshima.jp/index2.html": {
@@ -238,7 +258,10 @@
     "87e1b4aaf3b3",
     "1fa87f1ec7f4",
     "5c3b47ae9330",
-    "6a04cd122a5a"
+    "6a04cd122a5a",
+    "9db70f0df5f6",
+    "14edfd554272",
+    "de41a1dc2268"
    ]
   },
   "https://www.town.osakikamijima.hiroshima.jp/": {
@@ -292,7 +315,8 @@
     "1f2247d4823a",
     "d727a1e65007",
     "562c64a9cac7",
-    "467e620cad6d"
+    "467e620cad6d",
+    "623e49fd47d8"
    ]
   }
  }

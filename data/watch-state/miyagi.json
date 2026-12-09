@@ -120,7 +120,40 @@
     "31a50b84de64",
     "d1efb283bfbe",
     "ff5fd34917be",
-    "e9dd1bacd3fa"
+    "e9dd1bacd3fa",
+    "3520b17fb255",
+    "7c18b79b29c0",
+    "bacca63550f0",
+    "7affa8e83eb1",
+    "8afcb5032c68",
+    "8597d1002433",
+    "483600b6faca",
+    "9bc9968ea3e2",
+    "668ffd5aa210",
+    "f990fb175c62",
+    "35308f8ea0a8",
+    "9a21d8b1dbbd",
+    "3a040f335a3a",
+    "f95676296c74",
+    "4ca535b71f04",
+    "b5276e4e3df9",
+    "46cf4d4c283f",
+    "6148ebb38f59",
+    "07d14c0265db",
+    "9a81e575af90",
+    "a75532453ab2",
+    "ded919d5abe0",
+    "23add203bae3",
+    "da5652c56258",
+    "24b53e608494",
+    "10e8743d0451",
+    "a95a214434a7",
+    "1b09570f0cfb",
+    "2614724244ff",
+    "fb3aa0f470cd",
+    "757812b90665",
+    "c3e79b95e25d",
+    "0294a13f908b"
    ]
   },
   "https://www.city.sendai.jp/shinchaku/index.html": {
@@ -366,7 +399,16 @@
     "5459c054222f",
     "cc46744a292f",
     "dab483530771",
-    "24792d9dd381"
+    "24792d9dd381",
+    "b1ea03868ff3",
+    "350b713da75c",
+    "dacece637544",
+    "efd25bae56f4",
+    "e9e57121eff7",
+    "fc6ac6fa3f1e",
+    "7f6b8413e525",
+    "e2d358a0deb5",
+    "268e7361f6c5"
    ]
   },
   "https://www.city.ishinomaki.lg.jp/news01.rss": {
@@ -406,19 +448,29 @@
     "302eab745a42",
     "da4cc46a1a41",
     "2bfc28072212",
-    "fe9ba5f407cb"
+    "fe9ba5f407cb",
+    "e872f5c6c423",
+    "dd10dfc88b91",
+    "033bdff93fca",
+    "d03b2a26868d",
+    "f2ed83355180",
+    "a58f04c8953f",
+    "0a601b1d5289",
+    "45db8d76de6c",
+    "5956c1b50134",
+    "049f3c82d6ae"
    ]
   },
   "https://www.city.shiogama.miyagi.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.kesennuma.miyagi.jp/sitemap.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.city.natori.miyagi.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.town.watari.miyagi.jp/": {
@@ -578,15 +630,23 @@
     "891fe37b509c",
     "7504a8ad35f1",
     "4e9fa0292569",
-    "6bcfa8cf8598"
+    "6bcfa8cf8598",
+    "38ea60d0a03d",
+    "2b15dbc7e824",
+    "d530cd3949d8",
+    "eeae7715e671",
+    "4d4f1592539c",
+    "1c8b5c1a1496",
+    "dd565a6268c3",
+    "fc5bc70a35f0"
    ]
   },
   "https://www.town.yamamoto.miyagi.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.town.miyagi-matsushima.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.shichigahama.com/relax2/news_index.html": {
@@ -786,11 +846,12 @@
     "6a2b6545d395",
     "ca0c5439060f",
     "c8722099147a",
-    "21ee619533da"
+    "21ee619533da",
+    "d655215d0dd6"
    ]
   },
   "https://www.town.minamisanriku.miyagi.jp/sitemap.xml": {
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-04",
    "seen": []
   }
  }

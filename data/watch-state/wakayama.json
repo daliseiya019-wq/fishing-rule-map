@@ -200,7 +200,13 @@
     "4aaa6e991d95",
     "2c9eb5fb14db",
     "c964d22179f1",
-    "ec4e90dbfe27"
+    "ec4e90dbfe27",
+    "708322062a0f",
+    "bd6e84758739",
+    "66793ea0643f",
+    "fc2c8446fc58",
+    "d06f828c2106",
+    "bf4f8db91056"
    ]
   },
   "https://www.city.wakayama.wakayama.jp/site/uplist.html": {
@@ -327,11 +333,26 @@
     "8c8650c9e76c",
     "cd008506af6b",
     "4023cf1818d7",
-    "f4afec83ae14"
+    "f4afec83ae14",
+    "c7ff87c8dc22",
+    "3a2b7221f3b5",
+    "2c0da91eeb54",
+    "938247bc56e7",
+    "519e2073655d",
+    "21ad73eea27f",
+    "0b21db8b035c",
+    "ea8b77c8abb2",
+    "a766ec8a8075",
+    "ee61e545b261",
+    "5b7c8219e9a9",
+    "f321345d145a",
+    "6e88ddf4d307",
+    "56bd03b6a899",
+    "fe3d368ab2b8"
    ]
   },
   "https://www.city.kainan.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-08",
    "seen": []
   },
   "https://www.city.arida.lg.jp/newslist.html": {
@@ -369,7 +390,11 @@
     "c88e7deed993",
     "66829d693d19",
     "d662f8d8fe00",
-    "47ecd7826fc4"
+    "47ecd7826fc4",
+    "f480c9a03aa1",
+    "9535172eef7a",
+    "51256cff1c11",
+    "c78ebfd37f23"
    ]
   },
   "https://www.city.gobo.lg.jp/sitemap.xml": {
@@ -377,7 +402,7 @@
    "seen": []
   },
   "https://www.city.tanabe.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.city.shingu.lg.jp/": {
@@ -511,11 +536,19 @@
     "9facc53fb346",
     "9e28a9288c7a",
     "85fe530d9c9b",
-    "f7c469e8bf55"
+    "f7c469e8bf55",
+    "76ad34ea9ef2",
+    "462f209e2982",
+    "c5673447d384",
+    "e76ee67f47ff",
+    "d3ae6455b3a3",
+    "751b983ea8d0",
+    "e6105f120e30",
+    "3b2e0386bc3c"
    ]
   },
   "https://www.town.yuasa.wakayama.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.town.hirogawa.wakayama.jp/kankou/news-event/inamuranohimatsuri.html": {
@@ -647,11 +680,12 @@
     "f3883cd3e776",
     "ae47dce51d30",
     "f403f4b31d55",
-    "a83690ea80c6"
+    "a83690ea80c6",
+    "48600d194b88"
    ]
   },
   "https://www.town.wakayama-inami.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-08",
    "seen": [
     "59ee4b46c810",
     "1e36514a1e14",
@@ -968,7 +1002,8 @@
     "d030f9fcae61",
     "aa1acc0b3828",
     "ef3ba0d23436",
-    "ac0d581a439d"
+    "ac0d581a439d",
+    "f25c254dc87b"
    ]
   },
   "https://www.town.taiji.wakayama.jp/tyousei/information/index.html": {
@@ -1201,7 +1236,9 @@
     "ae9e10115bc4",
     "b7902b95f52c",
     "7460caae185d",
-    "444e2dd773e5"
+    "444e2dd773e5",
+    "46afb742071d",
+    "419966e38b52"
    ]
   }
  }

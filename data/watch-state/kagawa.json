@@ -39,15 +39,15 @@
    ]
   },
   "https://www.city.marugame.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.city.sakaide.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.city.kanonji.kagawa.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.higashikagawa.jp/sitemap.xml": {
@@ -55,7 +55,7 @@
    "seen": []
   },
   "https://www.city.mitoyo.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-08",
    "seen": []
   },
   "https://www.town.tonosho.kagawa.jp/": {
@@ -397,11 +397,12 @@
     "9dbcbee6358b",
     "5cf95a61d284",
     "c65e7f9c615e",
-    "c02ac31f6f51"
+    "c02ac31f6f51",
+    "8827cfe3003d"
    ]
   },
   "https://www.town.tadotsu.kagawa.jp/sitemap.xml": {
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-09",
    "seen": []
   }
  }
