@@ -52,51 +52,52 @@
       "page_date": "2025-11-25"
     },
     "https://kashima-fa.com/infomation/": {
-      "hash": "d24ccfeab9e7b0852c9b7c3d4ca748c5d6e37e110138383a1801c010ccc4d270"
+      "hash": "d24ccfeab9e7b0852c9b7c3d4ca748c5d6e37e110138383a1801c010ccc4d270",
+      "fail_count": 1
     },
     "https://www.kouwan.metro.tokyo.lg.jp/kanko/park/search": {
       "hash": "ff49576169199dc97b78ea33c67197920d5ecb29e772589726d51ec8d7d3f296",
       "page_date": "2025-09-05"
     },
     "https://www.tptc.co.jp/park/01_02": {
-      "hash": "7e36a73b8e66ff82cca6e060793aa63716027ab5149b5321605c88a76ad57252",
-      "page_date": "2026-10-21",
-      "changed_at": "2026-12-07T00:59:54+00:00"
+      "hash": "8be91be5b36ef8b94b9692c01cb5ce73c44cab622988f46d1782016b6fcb1314",
+      "page_date": "2026-12-10",
+      "changed_at": "2026-12-14T01:26:34+00:00"
     },
     "https://www.tptc.co.jp/park/03_07": {
-      "hash": "b387702087d5e9dfe55f1a27f8156d0180a9010fe87727e8507ecb5d6e4e1bb7",
-      "changed_at": "2026-12-07T00:59:54+00:00",
-      "page_date": "2026-12-03"
+      "hash": "a8cfae9e4a24e5db9c4724b70077c133276c3901d6c27df63c34941cb3d08305",
+      "changed_at": "2026-12-14T01:26:34+00:00",
+      "page_date": "2026-12-10"
     },
     "https://www.tptc.co.jp/park/02_01": {
-      "hash": "79cd5fb951c44ec56fba190574a477900b79d9b6d7f037afb6904e96e3081cb9",
-      "page_date": "2026-12-03",
-      "changed_at": "2026-12-07T00:59:54+00:00"
+      "hash": "8febe38d2c6d355032e65755fdd0311358f299a24d71df6a11c73bfa73b7b003",
+      "page_date": "2026-12-10",
+      "changed_at": "2026-12-14T01:26:34+00:00"
     },
     "https://www.tptc.co.jp/park/03_04": {
-      "hash": "0ec4e2e2b9ccad357cb9f2cc9a9c3b831b9727de182b63cafe2381ff6d95328e",
-      "page_date": "2026-12-03",
-      "changed_at": "2026-12-07T00:59:54+00:00"
+      "hash": "f83db47736930ec5d766ce055c1eef2924bc2b3a809995e11da9429d08850abd",
+      "page_date": "2026-12-10",
+      "changed_at": "2026-12-14T01:26:34+00:00"
     },
     "https://www.tptc.co.jp/park/03_03": {
-      "hash": "9968035945de187d382cfcd6e4d086c92c8ff0250c7be1f629b25eb66affd334",
-      "page_date": "2026-12-03",
-      "changed_at": "2026-12-07T00:59:54+00:00"
+      "hash": "e9aad35e87769ef8958a517533099973e426b81c43003d2f35dc1e4727a66a34",
+      "page_date": "2026-12-10",
+      "changed_at": "2026-12-14T01:26:34+00:00"
     },
     "https://www.tptc.co.jp/park/01_10": {
-      "hash": "8766a098fd242a6d80dcf3b18eadb9889c7d91c2bc535a514d160a0643e7893e",
-      "page_date": "2026-12-03",
-      "changed_at": "2026-12-07T00:59:54+00:00"
+      "hash": "435ac9b29eca9172699ad87a2a36c2546d91da2e584c513af068ffe9ad4a2289",
+      "page_date": "2026-12-10",
+      "changed_at": "2026-12-14T01:26:34+00:00"
     },
     "https://www.tptc.co.jp/park/02_04": {
-      "hash": "cabb3c61ef5b0534ec6c0c9aa9e7d8c74a48a7888484d1752fb9b307fde9ee11",
-      "changed_at": "2026-12-07T00:59:54+00:00",
-      "page_date": "2026-12-03"
+      "hash": "41c25cae5b53fea8f3958970999be7f70063daa739b0c79a42372d810bc6244d",
+      "changed_at": "2026-12-14T01:26:34+00:00",
+      "page_date": "2026-12-10"
     },
     "https://www.tptc.co.jp/park/02_05": {
-      "hash": "beb3c3bd3cb597263425e36f82d84cc6affad94a24bf215df4293658d7d5ae2f",
-      "page_date": "2026-12-03",
-      "changed_at": "2026-12-07T00:59:54+00:00"
+      "hash": "c7ea015dd93bab94d4a4446dc0b45c059255eadc322ecad820c511370ef005c9",
+      "page_date": "2026-12-10",
+      "changed_at": "2026-12-14T01:26:34+00:00"
     },
     "https://tokyo-south-seaside-parks.com/other-parks/": {
       "hash": "221ea85789db26edc48fb0aefd9a0b85e8b7cc1d66146ef3e3780d1b7b9b3fb8"
@@ -112,7 +113,8 @@
       "page_date": "2019-03-29"
     },
     "https://www.niigata.pa.hrr.mlit.go.jp/5393/": {
-      "hash": "dd967eeb645aea9f4b50475ebcd0f2f96ff5f5c7e15c43a9bad0e48c7ca481c1"
+      "hash": "97a597e4e35af55ae5e65512770795c9479b905254e5bc0a13fab64634de2ff7",
+      "changed_at": "2026-12-14T01:26:34+00:00"
     },
     "https://happyfishing.jp/rule/": {
       "hash": "74421a6b78e248875335157b1edfdfbf3b99dab1ff848ec2db253e819869db6f"
@@ -155,8 +157,9 @@
       "hash": "b3902eef537754f97eda74441c171c30a653c71bbf9712c7e821d75dc2b10439"
     },
     "https://www.city.shizuoka.lg.jp/s2431/s004730.html": {
-      "hash": "761ed0a42434add008c74b2e91a0681f27437ac2c18e3f6fa05e9606477260a2",
-      "page_date": "2026-11-14"
+      "hash": "28f94447cafa4335cef8dd5a888529cc02f3c630d709b5d5dd2fb9d9ff4ad0f1",
+      "page_date": "2026-12-11",
+      "changed_at": "2026-12-14T01:26:34+00:00"
     },
     "https://www.port-of-nagoya.jp/kanko/kankoshisetsu/1000895.html": {
       "hash": "9f4a72fffb3814af2e29395f32e4938da7f0f6009075c9dd132677cb495cc7b7",
@@ -170,8 +173,8 @@
       "page_date": "2026-01-23"
     },
     "https://kobeumiduri.jp/facility/": {
-      "hash": "dc3ff6cf3efc192a5a8eb31c8a847c7849126d66af99f4667c96fdc3e73cb607",
-      "changed_at": "2026-12-07T00:59:54+00:00"
+      "hash": "4cc01ef35a3ad251d3f719cb8862cf4a1ff081c875eb6a9083843bcc647f1b7e",
+      "changed_at": "2026-12-14T01:26:34+00:00"
     },
     "https://www.city.kobe.lg.jp/a67688/675097559697.html": {
       "hash": "86a3355e596379b5ddaa17552c1d2fd58217729981d97063aa4ff461ba9480dc"
@@ -247,9 +250,9 @@
       "changed_at": "2026-12-07T00:59:54+00:00"
     },
     "https://www.city.matsuyama.ehime.jp/kanko/kankoguide/shitestukoen/kashima/tosen.html": {
-      "hash": "3d6594034da8398e71e338ad74f94f2e9fe11780fd20bbe6c920c7a5dbcff996",
+      "hash": "47456ebc0880fdf50accfafbad58c21b3abf2c3905cd7c3ac7ee8e3e9045c24a",
       "page_date": "2026-11-25",
-      "changed_at": "2026-12-07T00:59:54+00:00"
+      "changed_at": "2026-12-14T01:26:34+00:00"
     },
     "https://www.city.kitakyushu.lg.jp/contents/10200100.html": {
       "hash": "9fe57d7dc1e96f4400f2395329b835fc2b23518c86ae07673508db2ad703960b",
@@ -313,9 +316,9 @@
       "page_date": "2026-11-10"
     },
     "https://www.town.oiso.kanagawa.jp/soshiki/sangyokankoubu/sangyo/tanto/oisoko/1358496911892.html": {
-      "hash": "92c8a3b23d9498f292d3945291513c2bd2cd57f8b5b6bfed86e4a8d2bbdaa3c7",
-      "page_date": "2026-10-20",
-      "changed_at": "2026-11-30T01:03:29+00:00"
+      "hash": "2492b176b881ef2f0c52c8fa23761ea16133c10f2c1a40a5fcd728018ffbaf54",
+      "page_date": "2026-12-10",
+      "changed_at": "2026-12-14T01:26:34+00:00"
     },
     "https://www.city.munakata.lg.jp/kanko/kiji0032575/index.html": {
       "hash": "8ee0e319fa0dd53aa3510a29e8cebc59d2641ed0af4e50fc5f6a4cc49a3b578d",
@@ -336,7 +339,8 @@
     "https://www.city.kainan.lg.jp/kakubusho/machizukuribu/norinsuisangakari/7961.html": {
       "hash": "6c6c097cf77c1a135078a907aa27c7dc7d4201260263838b0e820d303a8483d3",
       "page_date": "2026-02-24",
-      "fail_count": 1
+      "fail_count": 2,
+      "error": "HTTPError"
     },
     "https://www.city.shizuoka.lg.jp/s7524/s013047.html": {
       "hash": "75939ff267413772ce647802da6a41ec7022a6d574eb19f0bc9b959baf4ab65b",
@@ -350,9 +354,9 @@
       "page_date": "2025-12-03"
     },
     "https://www.pref.fukui.lg.jp/doc/fu-kouwan/index.html": {
-      "hash": "b4767db7592f5e2773877259dc237a99aada8d844bfaf27b5de6cb7c9b01707b",
-      "page_date": "2026-12-01",
-      "changed_at": "2026-12-07T00:59:54+00:00"
+      "hash": "4ab57cb99c981806eb4baf6c79344b0975bda984820b8edf48a6fee148b3420a",
+      "page_date": "2026-12-09",
+      "changed_at": "2026-12-14T01:26:34+00:00"
     },
     "https://www.pref.kagawa.lg.jp/takamatsukokanri/port_takamatsu/kisou2nd3rd.html": {
       "hash": "a4f9a7cddc4637bead08c73e45eb634d97cd50b36c4f9fd67c500afe1d634f00",
@@ -402,13 +406,14 @@
       "hash": "c543c43e30ccaf633ef18f120f763e492346482b2d3855f6863c8be8e1eb4428"
     },
     "https://www.pref.ibaraki.jp/koho/kurashi-qanda/kyoiku-bunka/yoka-recreation/umituri.html": {
-      "hash": "f0980922a56d4ed14855d1106c2fd6e84d5ba5224e86a74ced51cac10961680e",
-      "page_date": "2025-05-29"
+      "hash": "b763c17931637e7245b5c053154c3336445b6819cb835ebc156f21161dc5e534",
+      "page_date": "2026-12-07",
+      "changed_at": "2026-12-14T01:26:34+00:00"
     },
     "https://www.pref.ibaraki.jp/koho/kurashi-qanda/kyoiku-bunka/yoka-recreation/kawa_kosyou.html": {
-      "hash": "f36f8b6525f263aa300b1e2b3aeffa661a1c20b37c99f9decbd64d7b0b763f19",
+      "hash": "7110d2ae0d2e3be684f4806aa5c1798cb1f82986b62a75d4b887e91496af3f3d",
       "page_date": "2026-11-30",
-      "changed_at": "2026-12-07T00:59:54+00:00"
+      "changed_at": "2026-12-14T01:26:34+00:00"
     },
     "https://www.pref.ibaraki.jp/nourinsuisan/kasui/contents/ruleandmanner.html": {
       "hash": "1bae55729327d971f711fe6c1f7f7f4ef03bf3c0424f373d46007c7ed5a8e68c",
@@ -510,12 +515,14 @@
       "hash": "409630d40e166b534d31571e157aa5bc7a79f576057ae3d83721d095614d9907"
     },
     "https://www.pref.yamanashi.jp/shokusui/86113308216.html": {
-      "hash": "a43a89d1a320f5e62a2a5b721cc84516d28e4d360cb3aa9edc9fa568fd1618c4",
-      "page_date": "2026-11-18"
+      "hash": "f5b33e78f6ba0980d0b0dc357a02b770e3f85f7380f6df37f951b5f92c40ac2f",
+      "page_date": "2026-11-18",
+      "changed_at": "2026-12-14T01:26:34+00:00"
     },
     "https://www.pref.yamanashi.jp/shokusui/gyojyouzuyuugyokisoku.html": {
-      "hash": "dc05de07d0e004d7ff6507eed83ad33db88a994f6ff64b8f926208f98ba8fc24",
-      "page_date": "2026-10-20"
+      "hash": "86d243fa5c416a324320651425c1dc95e1308f35292b9882971770279e3d8b63",
+      "page_date": "2026-10-20",
+      "changed_at": "2026-12-14T01:26:34+00:00"
     },
     "https://www.pref.nagano.lg.jp/enchiku/sangyo/nogyo/engei-suisan/rule.html": {
       "hash": "fe6c473e9c747699768183bb50663052bfcf1ca38cd1a0120e7ad4fb7ebd3e8b",
