@@ -1,7 +1,7 @@
 {
  "sources": {
   "http://www.pref.akita.lg.jp/api/sitemap.xml": {
-   "lastmod": "2026-12-08",
+   "lastmod": "2026-12-15",
    "seen": [
     "d1a0d874d12f"
    ]
@@ -138,7 +138,21 @@
     "0faf41b2cb05",
     "f1884d738e7f",
     "cb59b85d1003",
-    "220ac75fec8a"
+    "220ac75fec8a",
+    "e90a6a0f35a1",
+    "9ff1af920ef6",
+    "2bec91246c2b",
+    "52a15031d861",
+    "10750aeb5951",
+    "6d364083adde",
+    "b9f995fd737d",
+    "ce68b47e2fe3",
+    "354ba395fbb6",
+    "927b984a7163",
+    "d2e37ef34016",
+    "5c58161dcc1c",
+    "b069e70cd969",
+    "f3c6ecbd3fd5"
    ]
   },
   "https://www.city.katagami.lg.jp/": {
@@ -185,7 +199,7 @@
    "seen": []
   },
   "https://www.town.happo.lg.jp/api/sitemap.xml": {
-   "lastmod": "2026-12-07",
+   "lastmod": "2026-12-14",
    "seen": [
     "807c0b75a307"
    ]

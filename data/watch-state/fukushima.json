@@ -1,7 +1,7 @@
 {
  "sources": {
   "http://www.pref.fukushima.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.city.iwaki.lg.jp/www/rss/topics.rdf": {
@@ -17,7 +17,7 @@
    ]
   },
   "https://www.city.soma.fukushima.jp/sitemap.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-14",
    "seen": []
   },
   "https://www.city.minamisoma.lg.jp/": {
@@ -61,23 +61,28 @@
     "b23980ed8c48",
     "337d0970c43e",
     "ca269f61dd5c",
-    "aa0cc54a4d6b"
+    "aa0cc54a4d6b",
+    "b5c8c9e92dbf",
+    "35db502f2ba1",
+    "e4358b1c6e1b",
+    "4ee31f56f1ba",
+    "72d040fa1f8d"
    ]
   },
   "https://www.tomioka-town.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.town.okuma.fukushima.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.town.namie.fukushima.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.shinchi-town.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": []
   }
  }

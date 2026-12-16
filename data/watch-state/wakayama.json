@@ -206,7 +206,16 @@
     "66793ea0643f",
     "fc2c8446fc58",
     "d06f828c2106",
-    "bf4f8db91056"
+    "bf4f8db91056",
+    "c29371b9ab90",
+    "34863efb5c11",
+    "4624e2ccb5aa",
+    "867136dcc077",
+    "59fffd6f742f",
+    "6bee89ba1f7a",
+    "f5e85112468a",
+    "871e8fb43576",
+    "0e1e5fe3b280"
    ]
   },
   "https://www.city.wakayama.wakayama.jp/site/uplist.html": {
@@ -348,11 +357,28 @@
     "f321345d145a",
     "6e88ddf4d307",
     "56bd03b6a899",
-    "fe3d368ab2b8"
+    "fe3d368ab2b8",
+    "f2bcbcc1b5c1",
+    "b0e1ece4fce0",
+    "fb3ea76f593a",
+    "203bfce37976",
+    "f751d51c1581",
+    "9d022279049c",
+    "4e3b6d1f63da",
+    "a7c75a81921b",
+    "ef53e427f5f7",
+    "8101241a4dbf",
+    "62c0022bcf58",
+    "f35055878d52",
+    "05f9d235dae4",
+    "efac4f09de80",
+    "1ef568ef16d5",
+    "c031f4b41931",
+    "9074e8dd5b7e"
    ]
   },
   "https://www.city.kainan.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-08",
+   "lastmod": "2026-12-09",
    "seen": []
   },
   "https://www.city.arida.lg.jp/newslist.html": {
@@ -394,7 +420,14 @@
     "f480c9a03aa1",
     "9535172eef7a",
     "51256cff1c11",
-    "c78ebfd37f23"
+    "c78ebfd37f23",
+    "e7f98d5f054a",
+    "296c035c05fc",
+    "dd05ffee30f0",
+    "08819907001c",
+    "9f753ccdd489",
+    "e192eb2dc541",
+    "43b9e8f58550"
    ]
   },
   "https://www.city.gobo.lg.jp/sitemap.xml": {
@@ -402,7 +435,7 @@
    "seen": []
   },
   "https://www.city.tanabe.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.city.shingu.lg.jp/": {
@@ -544,11 +577,15 @@
     "d3ae6455b3a3",
     "751b983ea8d0",
     "e6105f120e30",
-    "3b2e0386bc3c"
+    "3b2e0386bc3c",
+    "342e0e041962",
+    "a3b071fb31bc",
+    "76966e92c669",
+    "7eece68a87d7"
    ]
   },
   "https://www.town.yuasa.wakayama.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.town.hirogawa.wakayama.jp/kankou/news-event/inamuranohimatsuri.html": {
@@ -681,11 +718,12 @@
     "ae47dce51d30",
     "f403f4b31d55",
     "a83690ea80c6",
-    "48600d194b88"
+    "48600d194b88",
+    "b036eb5fc56c"
    ]
   },
   "https://www.town.wakayama-inami.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-08",
+   "lastmod": "2026-12-15",
    "seen": [
     "59ee4b46c810",
     "1e36514a1e14",
@@ -810,7 +848,8 @@
     "ca11f13092eb",
     "c4411456ae76",
     "2f0e3d0b4723",
-    "a8a64c8269e0"
+    "a8a64c8269e0",
+    "4d661f481f51"
    ]
   },
   "https://www.town.shirahama.wakayama.jp/": {
@@ -934,7 +973,10 @@
     "0a7407cf1add",
     "26e9d6179112",
     "1b4dcf19b723",
-    "e3c773198c49"
+    "e3c773198c49",
+    "2c614666a53b",
+    "f36e2187474a",
+    "e5e26bf90c48"
    ]
   },
   "https://www.town.nachikatsuura.wakayama.jp/menu/6": {
@@ -1238,7 +1280,10 @@
     "7460caae185d",
     "444e2dd773e5",
     "46afb742071d",
-    "419966e38b52"
+    "419966e38b52",
+    "8c14307c44a2",
+    "a8d65672ba83",
+    "b9c0f22ceea6"
    ]
   }
  }

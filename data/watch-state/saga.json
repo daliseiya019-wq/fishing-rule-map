@@ -328,15 +328,17 @@
     "d24a2d0fa05c",
     "06456d2c90d9",
     "99276db73b74",
-    "450efa4eae11"
+    "450efa4eae11",
+    "77216464c8a6",
+    "41293598376e"
    ]
   },
   "https://www.city.saga.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-08",
+   "lastmod": "2026-12-15",
    "seen": []
   },
   "https://www.city.karatsu.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.city.imari.saga.jp/services/rdf/rss10/1052.xml": {
@@ -411,7 +413,13 @@
     "08be1acc859a",
     "0f98b8b1225b",
     "dc45044e79fb",
-    "1f9ee287dc6a"
+    "1f9ee287dc6a",
+    "959cbd210c8a",
+    "80cb0ad91934",
+    "0deb42592bec",
+    "98e45bcf0fb2",
+    "dc8afb6e014f",
+    "5276e8f12ccf"
    ]
   },
   "https://www.city.kanzaki.saga.jp/rss/rss.xml": {
@@ -436,11 +444,23 @@
     "ba375edb891f",
     "6ed2d2b36848",
     "ee232f9bc2c7",
-    "b784e4ec11bb"
+    "b784e4ec11bb",
+    "30b64269c59b",
+    "3c79be552f15",
+    "57c9b0e8bc8e",
+    "44d3ea67e1c3",
+    "dfeac53eb32c",
+    "17ffad9d4228",
+    "cdec9b449a43",
+    "e0140c4a867c",
+    "fd3106e85afd",
+    "e828124b72b6",
+    "bdde527a0725",
+    "8650f6a67bc2"
    ]
   },
   "http://www.town.genkai.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.town.shiroishi.lg.jp/rss/topics.xml": {
@@ -476,7 +496,8 @@
     "dd3710b9d554",
     "2348d4054cbc",
     "cab1f82baba6",
-    "b04ed8489c0b"
+    "b04ed8489c0b",
+    "2ac351aef507"
    ]
   },
   "https://www.town.tara.lg.jp/rss/new.xml": {
@@ -510,7 +531,12 @@
     "7db3b90aa2cc",
     "7d69b3ab983a",
     "2faff4c16b4a",
-    "024fe9fc4483"
+    "024fe9fc4483",
+    "9cb887fe4731",
+    "80ffea451283",
+    "a75f1e3a94da",
+    "342915fefbe6",
+    "9084a568f973"
    ]
   }
  }

@@ -229,7 +229,12 @@
     "e573181aea03",
     "c5e2462d27ed",
     "aefe15917a77",
-    "11397146442c"
+    "11397146442c",
+    "1e3edcb3c877",
+    "04227bb8fb19",
+    "3115b3550fff",
+    "ab29d4732067",
+    "f9ec071d998d"
    ]
   },
   "https://www.city.yokkaichi.lg.jp/www/rss/topics.rdf": {
@@ -1070,11 +1075,22 @@
     "f271f202cf92",
     "b0e026507e22",
     "1dbbfdab8880",
-    "b6f6fb926c18"
+    "b6f6fb926c18",
+    "50345f205f6f",
+    "16c2a1a850e6",
+    "53ff7d879fe3",
+    "5a19a7738357",
+    "a0366c8c454c",
+    "0a9565e422cb",
+    "cc53ff95f27a",
+    "2fd2f1f0f3e8",
+    "38177445d24f",
+    "3c5ee52836bd",
+    "c7444d963c59"
    ]
   },
   "https://www.city.matsusaka.mie.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.city.kuwana.lg.jp/shinchaku/index.html": {
@@ -1220,7 +1236,43 @@
     "9bb7ae7f49cc",
     "5e63c25522ba",
     "dfe58e559229",
-    "f47ab25dd7fa"
+    "f47ab25dd7fa",
+    "627e7fa8fdfb",
+    "5eee9686f1d2",
+    "d82ea42405c3",
+    "a5c393e20710",
+    "554b78e4de75",
+    "0de9f1d24580",
+    "fda0d90a96c5",
+    "7f03d6ec2d63",
+    "19a2302de0be",
+    "b2e9855f022c",
+    "7b1236df8b71",
+    "ab5455574039",
+    "4e3be505b3a7",
+    "bbc38f0f8549",
+    "9ed2704e766a",
+    "dbcf5b19639d",
+    "3d49d2faa85c",
+    "b114c1e6ac3d",
+    "5425433ed331",
+    "e6ea4e82bb87",
+    "7568a6f4e2b9",
+    "a37a8665d698",
+    "1066dc0e32ab",
+    "9e6a23940598",
+    "b48f9fc58572",
+    "90aa55672001",
+    "be2fb014f1b1",
+    "63a7c9455843",
+    "07c6665bd238",
+    "cee65e770385",
+    "b30421b70bf2",
+    "f568871962a1",
+    "05c208c70293",
+    "544f3196df1b",
+    "6f96ba4e7c09",
+    "887ece45638a"
    ]
   },
   "https://www.city.suzuka.lg.jp/newslist.html": {
@@ -1360,11 +1412,21 @@
     "96bda5c92fe0",
     "861a85f0f209",
     "7800f2e8354b",
-    "0d63d5009e16"
+    "0d63d5009e16",
+    "2066f0c8f65f",
+    "b6a7ad1fe02f",
+    "b36e3f60e332",
+    "346c73a065a6",
+    "98303f1c47de",
+    "17f695ef386e",
+    "4d13f4f51f70",
+    "390b6e2613ba",
+    "d4cf9bed9b4e",
+    "0b53ab712cac"
    ]
   },
   "https://www.city.owase.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-08",
+   "lastmod": "2026-12-15",
    "seen": [
     "47a66fe39c4c",
     "f8fe1e4da00a",
@@ -1376,7 +1438,7 @@
    "seen": []
   },
   "https://www.city.kumano.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-08",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.city.shima.mie.jp/sitemap.xml": {
@@ -1456,11 +1518,13 @@
     "ce0cb95b7583",
     "094db5be14d3",
     "b2037d684d79",
-    "333e0ae4730e"
+    "333e0ae4730e",
+    "c4e12a7cb16e",
+    "127b3a90c894"
    ]
   },
   "https://www.town.meiwa.mie.jp/sitemap.xml": {
-   "lastmod": "2026-12-03",
+   "lastmod": "2026-12-15",
    "seen": []
   },
   "https://www.town.taiki.mie.jp/sitemap.xml": {
@@ -1485,7 +1549,7 @@
    ]
   },
   "https://www.town.mie-kihoku.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-08",
+   "lastmod": "2026-12-16",
    "seen": []
   }
  }

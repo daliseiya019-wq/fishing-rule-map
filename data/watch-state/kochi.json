@@ -1,7 +1,7 @@
 {
  "sources": {
   "https://www.city.kochi.kochi.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.city.muroto.kochi.jp/": {
@@ -123,7 +123,17 @@
     "236bcfb4dbe4",
     "876dda76c29b",
     "c42f0c3fb97e",
-    "94d940ff256b"
+    "94d940ff256b",
+    "80d634bc05f8",
+    "b23d7f7bb9fd",
+    "eba3fd636240",
+    "3b161e2be85e",
+    "fa81b5e1c848",
+    "bc5d8f2b06ab",
+    "fc3a6941c7c8",
+    "bf37c757949e",
+    "b3ec5453a835",
+    "2d4747531a5c"
    ]
   },
   "https://www.city.nankoku.lg.jp/": {
@@ -212,7 +222,11 @@
     "d43af5731f12",
     "60178b2c5f61",
     "847914da3349",
-    "9082066e6279"
+    "9082066e6279",
+    "d184ae6a846a",
+    "ba02ceeefb51",
+    "77ac09576d4e",
+    "212e2cf16d65"
    ]
   },
   "https://www.city.tosa.lg.jp/": {
@@ -315,7 +329,12 @@
     "fa58266e77ed",
     "b9ce26edad22",
     "db7e34157615",
-    "3bd511a6bfa9"
+    "3bd511a6bfa9",
+    "f2fe128a6fdc",
+    "92bf258566ce",
+    "6d4e509805f1",
+    "2099f74fbabe",
+    "45066cb3f8c0"
    ]
   },
   "https://www.city.susaki.lg.jp/": {
@@ -427,7 +446,8 @@
     "cf3e2d5eae67",
     "c22316945541",
     "a6d8f7a8133a",
-    "40775ca38ee9"
+    "40775ca38ee9",
+    "c4707ec90371"
    ]
   },
   "https://www.city.sukumo.kochi.jp/": {
@@ -460,7 +480,7 @@
    ]
   },
   "https://www.city.shimanto.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.city.kochi-konan.lg.jp/news_list.html": {
@@ -567,7 +587,10 @@
     "e7f39a8c2537",
     "15134ff0d385",
     "9b7feb19db25",
-    "1f831ac93e50"
+    "1f831ac93e50",
+    "59e1ec30ff83",
+    "7fed1b0d8c8a",
+    "53bfd55db50a"
    ]
   },
   "https://www.town.shimanto.lg.jp/news/": {
@@ -683,7 +706,10 @@
     "cbd4373d172f",
     "5a1541daae93",
     "482858c47dca",
-    "f64f92d5076a"
+    "f64f92d5076a",
+    "72d7525c0000",
+    "ace50644b279",
+    "618e64c27bf6"
    ]
   },
   "https://www.town.otsuki.kochi.jp/": {
@@ -839,7 +865,16 @@
     "0523ef6df130",
     "6571d73561a0",
     "0c66d51269b5",
-    "64c947b3a8ce"
+    "64c947b3a8ce",
+    "67daaf5659ad",
+    "abb2e3a589a1",
+    "4fdbdbaebc65",
+    "e3bc2127f311",
+    "7dedf0e511ed",
+    "c5ced1121cb5",
+    "71cce517e712",
+    "626da7d4cbc4",
+    "4425352f78ee"
    ]
   }
  }

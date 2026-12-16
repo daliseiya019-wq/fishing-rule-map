@@ -420,7 +420,89 @@
     "0403597bd7ae",
     "32265f911c5f",
     "e239294cd2b2",
-    "2b5972241818"
+    "2b5972241818",
+    "0a5ebfa2bf45",
+    "c6819316b0ea",
+    "3a6a972ecbd2",
+    "4ba2b8e8597f",
+    "f4ba32d8c537",
+    "6ee88d3c2881",
+    "3fb0de285deb",
+    "237bf509fcd2",
+    "fcf17d6d1f18",
+    "606457d733ee",
+    "7ba8c04ba8e9",
+    "5a4b18235233",
+    "7a14a9077956",
+    "595c15cb31db",
+    "42878f12d213",
+    "ff41e421af70",
+    "8d9e42e944f9",
+    "d327f871aeca",
+    "6a11c8fef3ab",
+    "af15a6aebbea",
+    "379d1effaa19",
+    "c8c6afc579c9",
+    "ea9eaf69bab9",
+    "91b62987ded7",
+    "f729666fb95f",
+    "1ce1aa77edb4",
+    "103a5388f5ff",
+    "d9c77345123a",
+    "7f14184f4fb3",
+    "50fac3b45eb5",
+    "32a5f55d1182",
+    "781ab4645244",
+    "e783c8b6e26e",
+    "7b01bccf19ab",
+    "64d82635d1d7",
+    "35e170d7e668",
+    "0c5e4ac6ee7e",
+    "eb9306e91a56",
+    "2f577686d986",
+    "2adc17cf2fb6",
+    "1775538f9525",
+    "948e20c99911",
+    "dd92e6b66d3d",
+    "c1cd604d263e",
+    "2e68680ae97b",
+    "95fbf358aef9",
+    "cf45762f1145",
+    "ddacc90ad1e4",
+    "0e27d3e3b52b",
+    "1bba026e7e23",
+    "be6334b13082",
+    "30d6841bd329",
+    "698362346338",
+    "ce8a5e9ccf1b",
+    "4d02357e5eac",
+    "5cd5c4a41d6b",
+    "06cf0bfcddb6",
+    "7be6f2583acc",
+    "7f455d0a9227",
+    "022cd26af48d",
+    "17be4da20d9b",
+    "58fd62ea751d",
+    "4f5cbd8fe97c",
+    "46ea79bdcbed",
+    "06118e9be4d2",
+    "526498e8d157",
+    "6be362a43c01",
+    "3f17d1f2f8e2",
+    "9f698fa625cf",
+    "29c575b82816",
+    "b0931525c732",
+    "c810c3c67951",
+    "71563aff2e33",
+    "02ce9ed86d13",
+    "80ae82bc6a9d",
+    "f13cca710913",
+    "b8cbbd17fcd4",
+    "563a82f1cdc3",
+    "eb4026e63e25",
+    "671629392396",
+    "9cb898e7bf81",
+    "5028fc3b6ef4"
    ]
   },
   "https://www.city.miyazaki.miyazaki.jp/news/rss.xml": {
@@ -461,15 +543,20 @@
     "3017f5fbb53b",
     "530eac5620a8",
     "88c61e0d2740",
-    "e23f886c232c"
+    "e23f886c232c",
+    "1684e781197d",
+    "a5b13e767c6f",
+    "7e38588bca8e",
+    "0fbf565f3c7d",
+    "06d058bd2be2"
    ]
   },
   "https://www.city.nobeoka.miyazaki.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.city.nichinan.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-04",
+   "lastmod": "2026-12-15",
    "seen": []
   },
   "https://www.city.kushima.lg.jp/": {
@@ -500,15 +587,15 @@
    ]
   },
   "https://www.town.shintomi.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-07",
+   "lastmod": "2026-12-15",
    "seen": []
   },
   "https://www.town.kawaminami.miyazaki.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.town.tsuno.lg.jp/prd/tno/portal/openapi/v1/sitemap/retrieve": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.town.kadogawa.lg.jp/": {
@@ -659,7 +746,8 @@
     "d10139561d78",
     "fed1f165fd4e",
     "235b4cd111e4",
-    "80f5f2082871"
+    "80f5f2082871",
+    "ba02a1074079"
    ]
   }
  }

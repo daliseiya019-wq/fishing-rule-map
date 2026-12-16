@@ -75,7 +75,10 @@
     "5d253750210a",
     "a140407501c6",
     "40f2db0819c2",
-    "0ee8a5053889"
+    "0ee8a5053889",
+    "c73860b04dd9",
+    "06b08e96aa89",
+    "47d8841ce6e9"
    ]
   },
   "https://www.city.hitachi.lg.jp/": {
@@ -191,11 +194,16 @@
     "98abe642db81",
     "08fa56688bc6",
     "e1ed1e2efc0f",
-    "0a1235aaa329"
+    "0a1235aaa329",
+    "fbc775d3ca4e",
+    "cacaf0f351eb",
+    "768c76a34d78",
+    "9bab00b078ac",
+    "ff31dc0c6281"
    ]
   },
   "https://www.city.kitaibaraki.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.city.kasumigaura.lg.jp/news.php": {
@@ -448,7 +456,40 @@
     "1be6203bf707",
     "00ccd043538c",
     "ebaf2eaef71f",
-    "5f07c77edac6"
+    "5f07c77edac6",
+    "ae25c0543663",
+    "0ce60dabd0c1",
+    "0ada758713ef",
+    "20a3b100f567",
+    "3f155c162cb4",
+    "d1e375bf8f6c",
+    "b3189e66cd5e",
+    "2e6b0267be75",
+    "7b08f7bffd9f",
+    "040f2c8872e2",
+    "2a257350ee20",
+    "2cf274df0e97",
+    "35beaf5c6a3f",
+    "26013b1be21a",
+    "1b19a6200da1",
+    "c78376537884",
+    "66485929db78",
+    "170ac30a4ca2",
+    "5d773d4fa052",
+    "bbd72d307ca6",
+    "ae7fa8aa12e1",
+    "e2e12bea4c81",
+    "4e5223727cc3",
+    "e9e3a41f5e00",
+    "b496c01878a5",
+    "ba2a0ee5f90c",
+    "a8b8411a3c54",
+    "3e807bdb6aeb",
+    "8d2500f3782e",
+    "e0aa1ecefee6",
+    "060a2a780a8a",
+    "44c3cf4dd756",
+    "b9b7d3c17c23"
    ]
   },
   "https://www.city.namegata.ibaraki.jp/": {
@@ -601,11 +642,20 @@
     "6f4f0124c502",
     "d7e180ec05f6",
     "c6d6e3094d28",
-    "ca0c24e06582"
+    "ca0c24e06582",
+    "a13ddd1616a6",
+    "a031bd7be1cf",
+    "c156f9568c4e",
+    "a7704fe38cb1",
+    "aca4c2a6648f",
+    "34e6bcc49a96",
+    "774368b9a967",
+    "23c52c249c32",
+    "0737e82df722"
    ]
   },
   "https://www.town.ibaraki.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": [
     "5b8e6425bd8c",
     "f34049f6d0d3",
@@ -733,7 +783,7 @@
    ]
   },
   "https://www.town.oarai.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-08",
+   "lastmod": "2026-12-15",
    "seen": []
   },
   "https://www.vill.miho.lg.jp/": {
@@ -821,7 +871,10 @@
     "1261979936b7",
     "f3fa0e021383",
     "9257aaec55e8",
-    "eac77cddc667"
+    "eac77cddc667",
+    "bf1c72cb684e",
+    "4c3510822e74",
+    "a54a059253f4"
    ]
   }
  }

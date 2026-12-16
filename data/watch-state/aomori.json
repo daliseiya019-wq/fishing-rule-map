@@ -115,7 +115,33 @@
     "2d54646a43ed",
     "963e13ca3091",
     "27ed747b5e65",
-    "d2c4ff4c5d59"
+    "d2c4ff4c5d59",
+    "e25deea06c3b",
+    "b4de9729c93c",
+    "3f3ba77c8439",
+    "7f490063d551",
+    "543556bdc4e2",
+    "69c0fa1e5519",
+    "688e8e34eed6",
+    "566aea346ae6",
+    "6f19acd4fa88",
+    "d68bc5009edf",
+    "3d6795109e6a",
+    "a8420cd8c9d0",
+    "4e40711eaba4",
+    "085d8b136405",
+    "e4c68642f855",
+    "b64adcd06564",
+    "a5a0b2329963",
+    "9a94bc48bdd8",
+    "c132b933a23d",
+    "542eecd73684",
+    "86efb420c97a",
+    "7a91e0cd3ab2",
+    "75caaa5233b9",
+    "48415f1dd0fc",
+    "1b2f490c4bc6",
+    "8c6f8cbb465a"
    ]
   },
   "https://www.city.aomori.aomori.jp/": {
@@ -219,7 +245,7 @@
    ]
   },
   "https://www.city.hachinohe.aomori.jp/sitemap.xml": {
-   "lastmod": "2026-12-08",
+   "lastmod": "2026-12-15",
    "seen": []
   },
   "https://www.city.goshogawara.lg.jp/": {
@@ -321,7 +347,9 @@
     "f93dae0ae765",
     "c4d7bdcb4ba5",
     "ae69ed5c7af7",
-    "1125b1e21d42"
+    "1125b1e21d42",
+    "94dda874483e",
+    "bb1691adc45e"
    ]
   },
   "https://www.city.misawa.lg.jp/rss.xml": {
@@ -406,7 +434,15 @@
     "f4ae2b5ce4f4",
     "d54ea9b88c87",
     "3266330506e8",
-    "4041e0860284"
+    "4041e0860284",
+    "43afb4e5d8dc",
+    "3c8658a92d77",
+    "6d4d97c487ad",
+    "5cd4798abd99",
+    "ba45ca368e43",
+    "17b7ce8aae01",
+    "ee799bf57223",
+    "8b44dcc654a1"
    ]
   },
   "https://www.city.tsugaru.aomori.jp/new.html": {
@@ -442,7 +478,7 @@
    ]
   },
   "https://www.town.hiranai.aomori.jp/sitemap.xml": {
-   "lastmod": "2026-12-08",
+   "lastmod": "2026-12-13",
    "seen": []
   },
   "https://www.town.imabetsu.lg.jp/news/": {
@@ -585,11 +621,12 @@
     "0cc61c064cb8",
     "e4ee38597e1d",
     "389921cb47d1",
-    "07e8e2661387"
+    "07e8e2661387",
+    "0196ba26ad7b"
    ]
   },
   "https://www.town.fukaura.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-08",
+   "lastmod": "2026-12-15",
    "seen": []
   },
   "https://www.town.nakadomari.lg.jp/news_list.html": {
@@ -625,7 +662,7 @@
    ]
   },
   "https://www.town.noheji.aomori.jp/sitemap.xml": {
-   "lastmod": "2026-12-04",
+   "lastmod": "2026-12-11",
    "seen": []
   },
   "https://www.rokkasho.jp/": {
@@ -644,7 +681,7 @@
    ]
   },
   "https://www.town.oirase.aomori.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.town.ooma.lg.jp/allnews_index.html": {
@@ -1203,17 +1240,18 @@
     "7d474de9c8a5",
     "941da2edcc58",
     "c1233678b85e",
-    "ce28d597c977"
+    "ce28d597c977",
+    "f570f89b9c23"
    ]
   },
   "https://www.kazamaura.jp/sitemap.xml": {
-   "lastmod": "2026-12-06",
+   "lastmod": "2026-12-14",
    "seen": [
     "7cdcc1e6d025"
    ]
   },
   "https://www.vill.sai.lg.jp/sitemap.xml": {
-   "lastmod": "2026-11-30",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.town.hashikami.lg.jp/rss.xml": {
@@ -1241,7 +1279,15 @@
     "3a73d7769b75",
     "472ba4f7febc",
     "8ac8227745bd",
-    "6d68469007ab"
+    "6d68469007ab",
+    "ecc9c6c99242",
+    "644847a42d1e",
+    "2cbfd7d00403",
+    "c5d838f2badc",
+    "76d4d1420e5f",
+    "b9f72eb54996",
+    "b20779e879e8",
+    "a59cffb62594"
    ]
   }
  }

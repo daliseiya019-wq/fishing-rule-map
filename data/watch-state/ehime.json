@@ -1,7 +1,7 @@
 {
  "sources": {
   "https://www.pref.ehime.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.city.matsuyama.ehime.jp/rss_news.xml": {
@@ -132,7 +132,12 @@
     "6b5dc9ed2dfe",
     "6f09ab6863b2",
     "1e35fe886ef4",
-    "33bacf63e7a8"
+    "33bacf63e7a8",
+    "792a1434b909",
+    "3351c9fa22e6",
+    "c57424122fd7",
+    "761e32cace9e",
+    "b271f430724f"
    ]
   },
   "https://www.city.imabari.ehime.jp/imabari/rss/rss.xml": {
@@ -161,27 +166,31 @@
     "bcdd84e106b5",
     "259c276ed4e6",
     "1b199add41e7",
-    "7d988100c96e"
+    "7d988100c96e",
+    "60f952ff4eec",
+    "894bf3b2cd3d",
+    "5d4e0b54e71f",
+    "e5df94a94bee"
    ]
   },
   "https://www.city.uwajima.ehime.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.city.yawatahama.ehime.jp/sitemap.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.city.niihama.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.city.saijo.ehime.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.city.ozu.ehime.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.city.iyo.lg.jp/new/index.html": {
@@ -274,23 +283,27 @@
     "43ec4f0f38ba",
     "b2fadb386151",
     "d3f6b77aa783",
-    "c9c2237cfc3a"
+    "c9c2237cfc3a",
+    "02abec91cf49",
+    "3088c8bbd438",
+    "728572ae756b",
+    "f8366cca194b"
    ]
   },
   "https://www.city.shikokuchuo.ehime.jp/sitemap01.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.city.seiyo.ehime.jp/sitemap.xml": {
-   "lastmod": "2026-12-08",
+   "lastmod": "2026-12-14",
    "seen": []
   },
   "https://www.town.kamijima.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-15",
    "seen": []
   },
   "https://www.town.ikata.ehime.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-09",
+   "lastmod": "2026-12-16",
    "seen": []
   },
   "https://www.town.ainan.ehime.jp/": {
