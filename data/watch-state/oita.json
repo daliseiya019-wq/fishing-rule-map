@@ -1,7 +1,7 @@
 {
  "sources": {
   "https://www.pref.oita.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-16",
+   "lastmod": "2026-12-23",
    "seen": []
   },
   "https://www.city.oita.oita.jp/shinchakuichiran/index.html": {
@@ -136,7 +136,27 @@
     "1292b182b000",
     "6cbfb3effb8d",
     "393820081fbf",
-    "efe04ed7f27d"
+    "efe04ed7f27d",
+    "4ccbd893c0e4",
+    "3a9a3a102df1",
+    "6e22d8c009a4",
+    "f7da9b732915",
+    "17c0631e6c54",
+    "d22d66bb0552",
+    "11b49d2130db",
+    "c3ea1ffa00b5",
+    "6e2a566e8033",
+    "f026d949a6fd",
+    "a2a036a6fb27",
+    "cd9502ca4382",
+    "609c59984198",
+    "149af89ca7f4",
+    "63ada78d45c8",
+    "03bfeceb27bd",
+    "96a7759b980f",
+    "ebf31e4222e3",
+    "97b258336f77",
+    "3bfbc8864c8a"
    ]
   },
   "https://www.city.beppu.oita.jp/rss/beppu.xml": {
@@ -197,15 +217,28 @@
     "79a704d4a37d",
     "524373935b1e",
     "34352cdf99c7",
-    "a303faa47180"
+    "a303faa47180",
+    "cf10c28860f2",
+    "3f545bc73f13",
+    "ed3a6b523ff9",
+    "1467669fa24e",
+    "fa89ef802791",
+    "a13a35891dea",
+    "7386bb48fafb",
+    "addbae14bf42",
+    "19e612100914",
+    "930f616e88c1",
+    "271ddc2c4203",
+    "f92e57efd137",
+    "2b4185a68039"
    ]
   },
   "https://www.city-nakatsu.jp/sitemap.xml": {
-   "lastmod": "2026-12-16",
+   "lastmod": "2026-12-23",
    "seen": []
   },
   "https://www.city.saiki.oita.jp/dynamic/sitemap.ashx": {
-   "lastmod": "2026-12-16",
+   "lastmod": "2026-12-23",
    "seen": []
   },
   "https://www.city.usuki.oita.jp/article/index.rss": {
@@ -234,31 +267,36 @@
     "46031f2bd055",
     "b524e78f3ace",
     "9c65a10c9d53",
-    "3cea8b338cb3"
+    "3cea8b338cb3",
+    "9f3b21b6963a",
+    "3f954f439e52",
+    "3ee3a98d6b27",
+    "66a2307cf4fd",
+    "44a19c89d308"
    ]
   },
   "https://www.city.tsukumi.oita.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-16",
+   "lastmod": "2026-12-23",
    "seen": []
   },
   "https://www.city.bungotakada.oita.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-16",
+   "lastmod": "2026-12-23",
    "seen": []
   },
   "https://www.city.kitsuki.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-18",
    "seen": []
   },
   "https://www.city.kunisaki.oita.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-16",
+   "lastmod": "2026-12-23",
    "seen": []
   },
   "https://www.himeshima.jp/sitemap.xml": {
-   "lastmod": "2026-12-15",
+   "lastmod": "2026-12-22",
    "seen": []
   },
   "https://www.town.hiji.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-15",
+   "lastmod": "2026-12-17",
    "seen": []
   }
  }

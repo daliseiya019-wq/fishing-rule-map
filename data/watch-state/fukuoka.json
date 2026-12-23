@@ -1,7 +1,7 @@
 {
  "sources": {
   "https://www.pref.fukuoka.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-16",
+   "lastmod": "2026-12-23",
    "seen": []
   },
   "https://www.city.kitakyushu.lg.jp/newslist.html": {
@@ -300,7 +300,27 @@
     "bebceb8cd274",
     "b6735b187582",
     "e5020e06ef15",
-    "7c06ee6da976"
+    "7c06ee6da976",
+    "da6d63cb19c6",
+    "3d0478ca6d9f",
+    "7aa2c6cc5afe",
+    "37da2e753fd0",
+    "c446d89570d9",
+    "c7bae0a90da1",
+    "6e799b90fdf2",
+    "74693e054bf5",
+    "002308e3a1a7",
+    "583923b75b26",
+    "c5aa9a3643f2",
+    "0440d8c60604",
+    "de5f2a3bb5fd",
+    "adbb59e6f8f7",
+    "64584edea00f",
+    "1b5e397c587f",
+    "5cea1badcd3d",
+    "4b3a980da8fa",
+    "fb0b04feb7a0",
+    "31006213b245"
    ]
   },
   "https://www.city.kitakyushu.lg.jp/kanko/newslist.html": {
@@ -407,7 +427,8 @@
     "4a120e9539a0",
     "4ac182e59e32",
     "5b4a01e3369d",
-    "7c06ee6da976"
+    "7c06ee6da976",
+    "c446d89570d9"
    ]
   },
   "https://www.city.fukuoka.lg.jp/new.html": {
@@ -771,7 +792,24 @@
     "fe8ec0cf7d47",
     "5ae47cd7d783",
     "2e9ce9de1bc7",
-    "6381e01a40d5"
+    "6381e01a40d5",
+    "3e38d8f99e00",
+    "5c0d998b6a7c",
+    "dce4d5de64e7",
+    "f740a4ad7e58",
+    "9755bb10965c",
+    "a38413977164",
+    "7fc7e7b39712",
+    "1af0ee86bb7e",
+    "8dc88eadb471",
+    "9eb812c47f0a",
+    "2736efc71dd7",
+    "54916cb36819",
+    "11f663ce1e05",
+    "d7ea8ffa5804",
+    "695445070a79",
+    "e2063d18248d",
+    "0c5fe6bf8481"
    ]
   },
   "https://www.city.yanagawa.fukuoka.jp/oshirase/rss.xml": {
@@ -894,7 +932,17 @@
     "1f6162c578ff",
     "5996f3c018c6",
     "edf2afb9b69f",
-    "ed205ae461ff"
+    "ed205ae461ff",
+    "3345853a4ca9",
+    "ae30288a6493",
+    "147f99484015",
+    "5838e19b819c",
+    "c55a23913ca7",
+    "b07ef9570a0e",
+    "99fa71db8ded",
+    "9baaad658431",
+    "23b0093d4622",
+    "b3ce63204bb4"
    ]
   },
   "https://www.city.yukuhashi.fukuoka.jp/rss/10/list1.xml": {
@@ -1039,11 +1087,25 @@
     "98d7e2f4f201",
     "79439fa261d4",
     "56e8f011e170",
-    "2028d1adad54"
+    "2028d1adad54",
+    "1dde1696ea4c",
+    "0d04198c0e29",
+    "1977a0ba1a9b",
+    "1b7d6ea11868",
+    "8298b46f6ad0",
+    "f9c286b40678",
+    "970f8d7ee6d5",
+    "14e93281b359",
+    "462731a8486e",
+    "d121ab581825",
+    "99bc131d47ec",
+    "d1cc1327db18",
+    "54f87a182648",
+    "9c33dfc6336d"
    ]
   },
   "https://www.city.munakata.lg.jp/dynamic/sitemap.ashx": {
-   "lastmod": "2026-12-16",
+   "lastmod": "2026-12-23",
    "seen": [
     "f6d44e454d18",
     "2e4b42532de4",
@@ -1614,23 +1676,32 @@
     "3c71c70752d8",
     "3882de678aa1",
     "9400ac919677",
-    "e87acfecb6a7"
+    "e87acfecb6a7",
+    "dcbabd7168c3",
+    "f06322581a77",
+    "efec3f4c0178",
+    "ec356f7a649f",
+    "5e7c0551d31f",
+    "27ca721445e7",
+    "7627d2023566",
+    "10ab8df173af",
+    "347fe39e3ad3"
    ]
   },
   "https://www.city.fukutsu.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-15",
+   "lastmod": "2026-12-22",
    "seen": []
   },
   "https://www.city.itoshima.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-15",
+   "lastmod": "2026-12-22",
    "seen": []
   },
   "https://www.town.shingu.fukuoka.jp/sitemap.xml": {
-   "lastmod": "2026-12-14",
+   "lastmod": "2026-12-22",
    "seen": []
   },
   "https://www.town.ashiya.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-16",
+   "lastmod": "2026-12-23",
    "seen": []
   },
   "https://www.town.onga.lg.jp/rss/10/list1.xml": {
@@ -1760,7 +1831,22 @@
     "1480107ec553",
     "a9f430d897fd",
     "15e6b9025473",
-    "5391a6b14a11"
+    "5391a6b14a11",
+    "4dd7ccbf70c6",
+    "0912650f3379",
+    "d2e170c54ca1",
+    "30710f66f30f",
+    "59c7bd738ec6",
+    "ed41b7352d0b",
+    "d4df4c4399d6",
+    "6644eb0e2f5f",
+    "0b1764774f4a",
+    "960f46a1b112",
+    "3ee80e58815f",
+    "7325a09e4929",
+    "b57164059883",
+    "2cf6733fe154",
+    "750ec00db37b"
    ]
   },
   "https://www.town.kanda.lg.jp/rss/10/list1.xml": {
@@ -1883,7 +1969,17 @@
     "96f7a0fb4861",
     "9acd850b3989",
     "ba7e1725b17a",
-    "15c646bdc63f"
+    "15c646bdc63f",
+    "f89c190293fc",
+    "97fac37066c0",
+    "7c3d622e8e3f",
+    "b22fbcee7966",
+    "8a6b48497fbc",
+    "cebbd483da63",
+    "f290996b81c1",
+    "598a917e7d28",
+    "d43bfd36020a",
+    "f0dab95d0645"
    ]
   },
   "https://www.town.yoshitomi.lg.jp/user/feed_out/gyosei_topics.xml": {
@@ -1998,7 +2094,15 @@
     "1b2e532a73ee",
     "3ec592fbc8a9",
     "c51223aa44df",
-    "c0b5164d4169"
+    "c0b5164d4169",
+    "a2d7df8ffef3",
+    "8a59284f7bc9",
+    "d9344f873711",
+    "da2067c17901",
+    "b6ec54baefb1",
+    "900191c11137",
+    "36e76e245c3d",
+    "67030dadf0be"
    ]
   },
   "https://www.city.miyama.lg.jp/news.html": {
@@ -2139,7 +2243,17 @@
     "4b0257bc3a90",
     "e864dc2eff49",
     "c3c81f7565fd",
-    "2191edffe4b7"
+    "2191edffe4b7",
+    "a80acf3b7b88",
+    "6fd7ad31369d",
+    "0bca49c07f09",
+    "d8ba653660b1",
+    "9d49e0bfb152",
+    "40a8f7a129e5",
+    "3a3b0e1cf263",
+    "dfd918f0c287",
+    "e8ab939e644b",
+    "abb3c454516d"
    ]
   },
   "https://www.town.okagaki.lg.jp/news.rss": {
@@ -2180,7 +2294,17 @@
     "9c5182c3246d",
     "d42b09f6e4d9",
     "efb113651d79",
-    "60713d175122"
+    "60713d175122",
+    "b9505fe91ef5",
+    "00171fa12932",
+    "bd106b9793d3",
+    "79878fe9c912",
+    "278cd7ee314e",
+    "071cf88c3e93",
+    "c1aec8e5de4a",
+    "6cf97793ab13",
+    "660e2b740975",
+    "1bb2758b7c00"
    ]
   },
   "https://www.town.chikujo.fukuoka.jp/": {
@@ -2323,7 +2447,17 @@
     "aa4af049157b",
     "37be7a3a8d4b",
     "b0fb5a1e8e77",
-    "21226dd0620d"
+    "21226dd0620d",
+    "b55571c51208",
+    "16b959d7bc06",
+    "9e323987d3a1",
+    "26210e038452",
+    "bf519bfc9402",
+    "6ed9388f71a9",
+    "059d1b498f35",
+    "0973cf929265",
+    "89beedfb3d89",
+    "3247760bbad7"
    ]
   },
   "https://www.city.okawa.lg.jp/news.rss": {
@@ -2370,7 +2504,10 @@
     "a49842cb1dbc",
     "7bec1bf2141c",
     "47740b5a1570",
-    "8c4e3929292c"
+    "8c4e3929292c",
+    "61b33a2d01d9",
+    "d18ac767091f",
+    "d51cb7e6f7dd"
    ]
   }
  }

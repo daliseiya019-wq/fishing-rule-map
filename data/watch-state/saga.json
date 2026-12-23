@@ -330,15 +330,27 @@
     "99276db73b74",
     "450efa4eae11",
     "77216464c8a6",
-    "41293598376e"
+    "41293598376e",
+    "c78e5af9c9fe",
+    "b4c12fb095c8",
+    "6d992dc3f66a",
+    "035ee77d5537",
+    "0dde38a595f7",
+    "ce27a0362758",
+    "574034307eed",
+    "6a7d8e2c4470",
+    "62523d08ea5a",
+    "14cd190cf2aa",
+    "0a909aa41c37",
+    "a7b2c8e4a2b0"
    ]
   },
   "https://www.city.saga.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-15",
+   "lastmod": "2026-12-23",
    "seen": []
   },
   "https://www.city.karatsu.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-16",
+   "lastmod": "2026-12-23",
    "seen": []
   },
   "https://www.city.imari.saga.jp/services/rdf/rss10/1052.xml": {
@@ -379,7 +391,19 @@
     "75e5c97d17fd",
     "cb70257a45b7",
     "69be6b7df239",
-    "52ca962308e3"
+    "52ca962308e3",
+    "d90b91605a39",
+    "64576ec5c46a",
+    "f4ccbf78380f",
+    "b9158feee2e1",
+    "f7775ed7bd26",
+    "8798f5fab530",
+    "76280f56cf47",
+    "12a9d00dec6f",
+    "b0b0041c662a",
+    "a5591e49edb5",
+    "ab8344b8d910",
+    "7be79c310eda"
    ]
   },
   "https://www.city.saga-kashima.lg.jp/rss/rss_output.php": {
@@ -419,7 +443,12 @@
     "0deb42592bec",
     "98e45bcf0fb2",
     "dc8afb6e014f",
-    "5276e8f12ccf"
+    "5276e8f12ccf",
+    "6b3789047e18",
+    "3eb7493120c1",
+    "ded48aba78e2",
+    "2ac91a80ff10",
+    "f97ffbcafba9"
    ]
   },
   "https://www.city.kanzaki.saga.jp/rss/rss.xml": {
@@ -456,11 +485,16 @@
     "fd3106e85afd",
     "e828124b72b6",
     "bdde527a0725",
-    "8650f6a67bc2"
+    "8650f6a67bc2",
+    "aa33bf1ee456",
+    "10b7f06dfb00",
+    "7d1de9a49cac",
+    "fd22511cdfef",
+    "4f4402d08018"
    ]
   },
   "http://www.town.genkai.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-16",
+   "lastmod": "2026-12-23",
    "seen": []
   },
   "https://www.town.shiroishi.lg.jp/rss/topics.xml": {
@@ -497,7 +531,11 @@
     "2348d4054cbc",
     "cab1f82baba6",
     "b04ed8489c0b",
-    "2ac351aef507"
+    "2ac351aef507",
+    "7398fab789bd",
+    "bc99e294855b",
+    "7f34c517b86c",
+    "1d639a40a00c"
    ]
   },
   "https://www.town.tara.lg.jp/rss/new.xml": {
@@ -536,7 +574,11 @@
     "80ffea451283",
     "a75f1e3a94da",
     "342915fefbe6",
-    "9084a568f973"
+    "9084a568f973",
+    "52865f156044",
+    "c490a05ead74",
+    "c67d8ba8a653",
+    "830902bdda6f"
    ]
   }
  }

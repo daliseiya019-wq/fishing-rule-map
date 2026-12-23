@@ -204,7 +204,39 @@
     "de42973fd96e",
     "33a3c32f0985",
     "5f759db390c2",
-    "140d3d87d053"
+    "140d3d87d053",
+    "0e731b1728c1",
+    "488d4e835cb0",
+    "d30e1c52e3f9",
+    "99ad15be676f",
+    "4218c99ea1d1",
+    "3b14069af6cd",
+    "9069702bec34",
+    "c5bffcf4e81e",
+    "cc4f076cd780",
+    "01d58f29310e",
+    "3a7ef1bffeda",
+    "ac992d33f611",
+    "a700d5839517",
+    "b5399714e46e",
+    "b492978ae720",
+    "16875d7146d8",
+    "c7ca6cf6b119",
+    "427db795776b",
+    "5d992c7b17ce",
+    "38eca5686075",
+    "398712d37718",
+    "3089bb9fe93d",
+    "33598009d9f0",
+    "bbf3555af8e8",
+    "cc5f747b54bb",
+    "7255925637a7",
+    "bb1096a5d34a",
+    "43a40e483ca9",
+    "9d08ab22f4ea",
+    "fa1f09e69ab4",
+    "bf2ff4325aa2",
+    "e78edd733c53"
    ]
   },
   "https://www.city.kobe.lg.jp/": {
@@ -321,7 +353,7 @@
    ]
   },
   "https://www.city.himeji.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-16",
+   "lastmod": "2026-12-23",
    "seen": []
   },
   "https://www.city.akashi.lg.jp/shise/koho/oshirase/index.html": {
@@ -526,11 +558,18 @@
     "1aff45123d36",
     "fecb1a189262",
     "76cbbf3e4186",
-    "ceb5b9b4deca"
+    "ceb5b9b4deca",
+    "52107af98331",
+    "32d49066230c",
+    "03387d6830e0",
+    "2cf14ad8e5f0",
+    "c00ffc3ebcbe",
+    "201bb79c9061",
+    "f7c2da6a2d7f"
    ]
   },
   "https://www.city.sumoto.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-16",
+   "lastmod": "2026-12-23",
    "seen": []
   },
   "https://www.city.toyooka.lg.jp/": {
@@ -744,19 +783,26 @@
     "9840e4d00250",
     "24efd258962c",
     "b32a32dda1c0",
-    "9e508d30eb91"
+    "9e508d30eb91",
+    "7023c7ecd6af",
+    "f381c7ae9c9f",
+    "5fc68386aa79",
+    "910379539fa9",
+    "d1665f2435f4",
+    "8040c556aa30",
+    "a8fdeb07449e"
    ]
   },
   "https://www.city.minamiawaji.hyogo.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-16",
+   "lastmod": "2026-12-23",
    "seen": []
   },
   "https://www.city.awaji.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-16",
+   "lastmod": "2026-12-23",
    "seen": []
   },
   "https://www.city.tatsuno.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-14",
+   "lastmod": "2026-12-22",
    "seen": []
   },
   "https://www.town.harima.lg.jp/shinchaku/index.html": {
@@ -914,7 +960,7 @@
    ]
   },
   "https://www.town.mikata-kami.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-11",
+   "lastmod": "2027-01-01",
    "seen": []
   },
   "https://www.town.shinonsen.hyogo.jp/": {
@@ -1068,7 +1114,13 @@
     "afc6b33a81ef",
     "3748a8f5b755",
     "da95a03ae70f",
-    "b142ea6b2222"
+    "b142ea6b2222",
+    "490607bc6d9d",
+    "55e66ef40bdb",
+    "6cd032d12640",
+    "3268df6bb6a1",
+    "90dd11476a6d",
+    "42b38b8492c8"
    ]
   }
  }

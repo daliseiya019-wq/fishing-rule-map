@@ -1,7 +1,7 @@
 {
  "sources": {
   "https://www.pref.hiroshima.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-16",
+   "lastmod": "2026-12-23",
    "seen": []
   },
   "https://www.city.hiroshima.lg.jp/newslist.html": {
@@ -223,11 +223,28 @@
     "4af6e46f62af",
     "59f069e6b262",
     "cf36296f9384",
-    "e49c3e5e2be4"
+    "e49c3e5e2be4",
+    "81af154a089d",
+    "09307d4f5e44",
+    "712d61fbb859",
+    "b4a1d017f8da",
+    "ab0f9ac74a4b",
+    "c3d9e88aa6d6",
+    "fb78d7bcd765",
+    "8cb6f5484381",
+    "84b0de429ec0",
+    "a7b7c104e130",
+    "8f7c16ff3e01",
+    "ea138ae9f67d",
+    "9b283cde2b92",
+    "a941c9d43033",
+    "d04598b6a6b8",
+    "41a3d9266e42",
+    "a0f3ece81888"
    ]
   },
   "https://www.city.kure.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-16",
+   "lastmod": "2026-12-23",
    "seen": []
   },
   "https://www.city.takehara.lg.jp/news_list.html": {
@@ -257,27 +274,27 @@
    ]
   },
   "https://www.city.mihara.hiroshima.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-16",
+   "lastmod": "2026-12-23",
    "seen": []
   },
   "https://www.city.onomichi.hiroshima.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-16",
+   "lastmod": "2026-12-23",
    "seen": []
   },
   "http://www.city.fukuyama.hiroshima.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-16",
+   "lastmod": "2026-12-23",
    "seen": []
   },
   "https://www.city.otake.hiroshima.jp/sitemap.xml": {
-   "lastmod": "2026-12-15",
+   "lastmod": "2026-12-23",
    "seen": []
   },
   "https://www.city.higashihiroshima.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-14",
+   "lastmod": "2026-12-23",
    "seen": []
   },
   "https://www.city.hatsukaichi.hiroshima.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-16",
+   "lastmod": "2026-12-23",
    "seen": []
   },
   "https://www.city.etajima.hiroshima.jp/index2.html": {
@@ -348,7 +365,9 @@
     "d727a1e65007",
     "562c64a9cac7",
     "467e620cad6d",
-    "623e49fd47d8"
+    "623e49fd47d8",
+    "48023bdc805f",
+    "0b7c92cabbe8"
    ]
   }
  }

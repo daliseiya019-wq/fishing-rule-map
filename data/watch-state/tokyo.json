@@ -113,7 +113,7 @@
    ]
   },
   "https://www.town.oshima.tokyo.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-16",
+   "lastmod": "2026-12-23",
    "seen": []
   },
   "https://www.niijima.com/news/index.html": {
@@ -205,11 +205,14 @@
     "a206fac63bc9",
     "5a5f37d9258a",
     "927e40f2b565",
-    "3f1daff8f296"
+    "3f1daff8f296",
+    "bfe848cac2c0",
+    "29a67def1e05",
+    "81d4f2c5f6ac"
    ]
   },
   "https://www.vill.kouzushima.tokyo.jp/wp-sitemap.xml": {
-   "lastmod": "2026-12-15",
+   "lastmod": "2026-12-19",
    "seen": [
     "45653e728568",
     "b2514f93ac65",
@@ -313,7 +316,9 @@
     "d650660718bf",
     "6933638857bb",
     "eaee3ff137ad",
-    "37f99b9986d8"
+    "37f99b9986d8",
+    "0ad2b7731e4e",
+    "797d1b48727e"
    ]
   },
   "https://www.town.hachijo.tokyo.jp/news/": {
@@ -537,7 +542,23 @@
     "7a30ec1ee405",
     "9f72fba09f05",
     "72a50ec78cc4",
-    "08d908ccbc07"
+    "08d908ccbc07",
+    "7959c77da7cf",
+    "f483213991ac",
+    "87c74d502bd4",
+    "ca2851ee7a1f",
+    "e4234e60349a",
+    "0c3fa2177ede",
+    "5f7db48d287f",
+    "7b2b284f28ae",
+    "a8205fd16c11",
+    "9f154d76d8ad",
+    "2910b569924d",
+    "143c7debb0a2",
+    "2e5eb7383a1f",
+    "6d6b4bfa1769",
+    "58f0e0a84c89",
+    "9608f1adf44c"
    ]
   },
   "https://en.vill.ogasawara.tokyo.jp/": {
