@@ -1,7 +1,7 @@
 {
  "sources": {
   "https://www.city.kochi.kochi.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.city.muroto.kochi.jp/": {
@@ -143,7 +143,20 @@
     "0848779effa5",
     "086ad029ac45",
     "de3b2ee2bc19",
-    "8228f1ae2c2e"
+    "8228f1ae2c2e",
+    "f478881428ee",
+    "c2eed75aaef1",
+    "177288b40db0",
+    "04bae954f4ba",
+    "a49b61da8fee",
+    "64b9b374a255",
+    "dd653ea0d624",
+    "253e1a1c6ab3",
+    "665af91281cb",
+    "d7b6e72e941c",
+    "21c4296cb07c",
+    "9adaefc1ccd3",
+    "6024f5657b96"
    ]
   },
   "https://www.city.nankoku.lg.jp/": {
@@ -242,7 +255,12 @@
     "77c6bde29619",
     "6187f30214d8",
     "386d57038f95",
-    "b718b9572c8e"
+    "b718b9572c8e",
+    "8251aed5fbc2",
+    "d58253af4b41",
+    "830cac041479",
+    "35358fcd14bd",
+    "0ecc9102aa2f"
    ]
   },
   "https://www.city.tosa.lg.jp/": {
@@ -358,7 +376,13 @@
     "4af373fb22a4",
     "64acce957de3",
     "fcbab4bc2fa4",
-    "6e56ccb8dbb7"
+    "6e56ccb8dbb7",
+    "dba71b300fc9",
+    "e13ca57070a1",
+    "7cbcea91110d",
+    "3baa65e6a589",
+    "4d23c4e1860f",
+    "8d136dcc94e7"
    ]
   },
   "https://www.city.susaki.lg.jp/": {
@@ -477,7 +501,16 @@
     "c9c369ed89d2",
     "91e807fbbbff",
     "c4917dd91d0f",
-    "315cf1c24ca3"
+    "315cf1c24ca3",
+    "ac850cf31a2f",
+    "7ce2ac0f9e86",
+    "91b4d6826a63",
+    "0861e0c75a58",
+    "43d1b355d06c",
+    "bf8e9b50cfa8",
+    "5c5ea5d0a930",
+    "ef8a7ef66abb",
+    "7792f00fbbbd"
    ]
   },
   "https://www.city.sukumo.kochi.jp/": {
@@ -510,7 +543,7 @@
    ]
   },
   "https://www.city.shimanto.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.city.kochi-konan.lg.jp/news_list.html": {
@@ -623,7 +656,9 @@
     "53bfd55db50a",
     "77af63336a1f",
     "3a0fe5ad1f9b",
-    "c4ee13536e69"
+    "c4ee13536e69",
+    "fad00e5c7a0e",
+    "cb3aaf80751b"
    ]
   },
   "https://www.town.shimanto.lg.jp/news/": {
@@ -745,7 +780,12 @@
     "618e64c27bf6",
     "2ba5435f099c",
     "701eabddba99",
-    "d80ee3aa2c1c"
+    "d80ee3aa2c1c",
+    "448308ea0abc",
+    "db5243029f12",
+    "a385095a3b38",
+    "1cef0b21becc",
+    "4ebef8064129"
    ]
   },
   "https://www.town.otsuki.kochi.jp/": {
@@ -917,7 +957,16 @@
     "e6bc18763d6c",
     "d39b385ae68d",
     "b765cc2d7271",
-    "ac373b5c3a90"
+    "ac373b5c3a90",
+    "db7650b54e07",
+    "af2a761facb3",
+    "55813f54a6ef",
+    "3ddd5d00a35e",
+    "92d5c689a3e2",
+    "79852ac16435",
+    "114ec90e5ac6",
+    "519b24d52432",
+    "a255cacdf82f"
    ]
   }
  }

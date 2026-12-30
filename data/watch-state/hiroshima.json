@@ -1,7 +1,7 @@
 {
  "sources": {
   "https://www.pref.hiroshima.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.city.hiroshima.lg.jp/newslist.html": {
@@ -240,11 +240,28 @@
     "a941c9d43033",
     "d04598b6a6b8",
     "41a3d9266e42",
-    "a0f3ece81888"
+    "a0f3ece81888",
+    "0c103380155e",
+    "01b26c40227e",
+    "1affcb1bc864",
+    "84ef834a1cbe",
+    "cde1aeec7c95",
+    "251531f337db",
+    "11d317cc4d53",
+    "a78bdf642608",
+    "1fd39cfbc09c",
+    "4eb6118ee1ac",
+    "ab4339e81853",
+    "2804a82ea05b",
+    "c6382fe5c126",
+    "b666e248757d",
+    "dca1ad48b6fb",
+    "d60b6939c26b",
+    "7b91d479fcb1"
    ]
   },
   "https://www.city.kure.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.city.takehara.lg.jp/news_list.html": {
@@ -274,27 +291,27 @@
    ]
   },
   "https://www.city.mihara.hiroshima.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.city.onomichi.hiroshima.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "http://www.city.fukuyama.hiroshima.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.city.otake.hiroshima.jp/sitemap.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-28",
    "seen": []
   },
   "https://www.city.higashihiroshima.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-25",
    "seen": []
   },
   "https://www.city.hatsukaichi.hiroshima.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.city.etajima.hiroshima.jp/index2.html": {
@@ -310,7 +327,8 @@
     "14edfd554272",
     "de41a1dc2268",
     "fc90e86eb7d7",
-    "8a352a123906"
+    "8a352a123906",
+    "c04c788e57fb"
    ]
   },
   "https://www.town.osakikamijima.hiroshima.jp/": {
@@ -367,7 +385,8 @@
     "467e620cad6d",
     "623e49fd47d8",
     "48023bdc805f",
-    "0b7c92cabbe8"
+    "0b7c92cabbe8",
+    "bc9672dfa26f"
    ]
   }
  }

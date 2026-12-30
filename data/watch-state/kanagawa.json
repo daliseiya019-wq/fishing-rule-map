@@ -1,7 +1,7 @@
 {
  "sources": {
   "https://www.pref.kanagawa.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-22",
+   "lastmod": "2026-12-28",
    "seen": []
   },
   "https://www.city.yokohama.lg.jp/": {
@@ -130,7 +130,8 @@
     "90d5aa6a8176",
     "e5f60415762d",
     "39fbd0f84cb2",
-    "2f40b1681cf1"
+    "2f40b1681cf1",
+    "389f8f30ae9c"
    ]
   },
   "https://www.city.yokosuka.kanagawa.jp/": {
@@ -224,7 +225,16 @@
     "c58d0625cc70",
     "fd03543977b5",
     "0afc33f2ac54",
-    "28c927d44867"
+    "28c927d44867",
+    "72ea4d670624",
+    "250d1e8914e8",
+    "1c3ac6e5c479",
+    "281bbab3d6d7",
+    "31b042b74e65",
+    "71b3022ed56f",
+    "59e3da3ef303",
+    "7f9e6affc559",
+    "042e73d623e7"
    ]
   },
   "https://www.city.kamakura.kanagawa.jp/oshirase/index.html": {
@@ -320,7 +330,17 @@
     "9c3dcb2f4e24",
     "20c4b051fd4c",
     "323df5ea2a75",
-    "252900ab49b1"
+    "252900ab49b1",
+    "f38dc855db80",
+    "7bbafcaa8767",
+    "fdf207c0d718",
+    "088022752d74",
+    "3de3383baacf",
+    "4d7901003eca",
+    "cf541d0b9572",
+    "52d7848e8107",
+    "026e7da25048",
+    "3aa48f51a85f"
    ]
   },
   "https://www.city.fujisawa.kanagawa.jp/shinchaku/index.html": {
@@ -459,11 +479,31 @@
     "bc9a2b53ae24",
     "5a1ab6adf0d5",
     "cef87452a4ba",
-    "721d700f64ab"
+    "721d700f64ab",
+    "e5f2769b9abb",
+    "38f30134df4c",
+    "e69932ead5e8",
+    "55767d8eba93",
+    "db639a9c2798",
+    "74d43cc7e480",
+    "08fc7e2c5cbf",
+    "7a8819e4c6d6",
+    "87a8817087e3",
+    "a0d4671c9d0b",
+    "1e1148fef66e",
+    "3ae5f1a5cf5d",
+    "dfbafd2265db",
+    "2cc7ce22abce",
+    "012f6cf722ff",
+    "4bf1a85cea47",
+    "e505ccd71c74",
+    "40fd1d8acfb9",
+    "afca5ef54023",
+    "08c6eb4c1d33"
    ]
   },
   "https://www.city.odawara.kanagawa.jp/sitemap.xml": {
-   "lastmod": "2026-12-22",
+   "lastmod": "2026-12-28",
    "seen": []
   },
   "https://www.city.chigasaki.kanagawa.jp/about/update.html": {
@@ -1222,7 +1262,111 @@
     "98d61d0abe62",
     "5f5f192095d8",
     "e1a862414f0b",
-    "cc1616c82f68"
+    "cc1616c82f68",
+    "e749d8d43e18",
+    "de8a4e6477df",
+    "1e74ed8527fd",
+    "0132f3c1b859",
+    "55105d5b724b",
+    "bbf22a2a4650",
+    "0f7d1b0ba9f9",
+    "c87ec78c58db",
+    "90d86f6fbb89",
+    "e5d1e5f6a9e5",
+    "fa21aba709f4",
+    "d93b5dd1b467",
+    "4b00583233ee",
+    "a4a56a95fcec",
+    "362e3e9b5727",
+    "b6e7f69687ff",
+    "3d93be2ca6d7",
+    "709ab0e94279",
+    "40793e7f8a79",
+    "fd2b4d06c028",
+    "b84802e513fc",
+    "5e8a09ac8a2f",
+    "4ac59b26ce8b",
+    "a3d19eb0bc8e",
+    "5922417cfb46",
+    "2eb8840b12c4",
+    "00cb253d4ff3",
+    "937da606fde5",
+    "4273f37d3c4a",
+    "bbe8c6112558",
+    "bfe0f5e507f0",
+    "2b48c860b21a",
+    "70f9fbb8b110",
+    "221ba5e9d027",
+    "524a5c7bb188",
+    "7ed6868c75ce",
+    "d0c60c3fc72f",
+    "9516e67ba1e2",
+    "b8134b7168e6",
+    "293876f3ed73",
+    "3f7b95aeeeff",
+    "7dce699b1cd1",
+    "100b65c29e73",
+    "bf2ee8e892e9",
+    "b3ae3268fb39",
+    "22c6b2fb241c",
+    "595462c94754",
+    "df46e067f84f",
+    "cd9390546913",
+    "58d2da1bb93b",
+    "0dc7c2a66427",
+    "2ac2253552a3",
+    "8bd31da42cc1",
+    "e7749238058a",
+    "fe7fa1a1e7df",
+    "0a2b2e4f99c5",
+    "a54e58b449a7",
+    "d4969b393b48",
+    "d8d9353ff3ff",
+    "bda053c52867",
+    "39ad3dbff93f",
+    "63e4a346505e",
+    "e1e153c64427",
+    "4a862fa3e4d5",
+    "a7799a97751b",
+    "e26b12359bf3",
+    "b1b930da39d0",
+    "ba96604a1075",
+    "1919c96fcdb1",
+    "7ce85424b219",
+    "a820f06b6c6d",
+    "796076b77ece",
+    "db5a0c743b9c",
+    "47f64f4eeaae",
+    "e9b95fbd7722",
+    "22daf93af746",
+    "42b7edf52132",
+    "09e45d36a4c0",
+    "d891546cd03c",
+    "c00cd8e53244",
+    "6b345aa24b16",
+    "0fa8728f5005",
+    "c1b2a67b0412",
+    "52cb9c00d796",
+    "735250adb1f7",
+    "9b18c7f58643",
+    "b26fbca950e6",
+    "905db200a637",
+    "e0f6787dfe34",
+    "aa932d340e8b",
+    "15320d0b0ceb",
+    "a7a0caf41947",
+    "3206dfea5ae5",
+    "bb76aa4d332f",
+    "ae66182df4c9",
+    "120ebab28eeb",
+    "b6fdf3ee852c",
+    "5f64e7a24f18",
+    "abbd2db884cf",
+    "ff4c0089ed5b",
+    "14c2bb75a7f5",
+    "cb402740d759",
+    "bc247db7fedc",
+    "78f56f9e208b"
    ]
   },
   "https://www.city.zushi.kanagawa.jp/news.rss": {
@@ -1273,11 +1417,23 @@
     "315de3ac52b3",
     "00a4dfb62fb3",
     "6513c5f1494c",
-    "238fb723d12f"
+    "238fb723d12f",
+    "3b7a6a381eb3",
+    "5f924a97a116",
+    "b14bf8142b23",
+    "4cfd03418e89",
+    "0f1b1cf2fd04",
+    "b35800074e48",
+    "20a549e0626d",
+    "311655ef69ee",
+    "f58a0893170a",
+    "539f9cc341d6",
+    "c66fb079532d",
+    "08c760bc2743"
    ]
   },
   "https://www.city.miura.kanagawa.jp/sitemap.xml": {
-   "lastmod": "2026-12-17",
+   "lastmod": "2026-12-25",
    "seen": []
   },
   "https://www.town.hayama.lg.jp/sitemap.xml": {
@@ -1343,7 +1499,18 @@
     "e201edd939fd",
     "71f52e4401e1",
     "a432b2f6b828",
-    "7ef7a97b73fa"
+    "7ef7a97b73fa",
+    "5b819194e8f3",
+    "fb5590ef701d",
+    "358495e1340a",
+    "604d190ad02c",
+    "c845d3691e07",
+    "7fdf5eaeffad",
+    "5896c982e187",
+    "071180d2a77b",
+    "30ac972e2442",
+    "2bd5fd360df6",
+    "ed2373f61098"
    ]
   },
   "https://www.town.manazuru.kanagawa.jp/news.html": {
@@ -1365,7 +1532,7 @@
    ]
   },
   "https://www.town.yugawara.kanagawa.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   }
  }

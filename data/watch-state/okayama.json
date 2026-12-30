@@ -1,7 +1,7 @@
 {
  "sources": {
   "https://www.pref.okayama.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.city.okayama.jp/": {
@@ -81,7 +81,9 @@
     "b66516c11f26",
     "59fb0d7fb2b9",
     "211da6da8c10",
-    "4cce7259e1b2"
+    "4cce7259e1b2",
+    "61f458f88d96",
+    "b3858cd86214"
    ]
   },
   "https://www.city.kurashiki.okayama.jp/rss_list/news.rss": {
@@ -321,27 +323,42 @@
     "cbc93f76a254",
     "22f86a33f93a",
     "1de3df12278b",
-    "62127274b8c8"
+    "62127274b8c8",
+    "56c4997f98fe",
+    "16974db4c367",
+    "be63747eb3fc",
+    "deb67db37d56",
+    "3e68a735a8f0",
+    "2163f42b4416",
+    "ecdee1dac8fd",
+    "c8094b8d03f9",
+    "83e484cba810",
+    "de10b4148923",
+    "cd2e99edd305",
+    "ce5248da3841",
+    "e71a0188cc77",
+    "58001cda447d",
+    "118dbbad7d62"
    ]
   },
   "https://www.city.tamano.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.city.kasaoka.okayama.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.city.bizen.okayama.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.city.setouchi.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.city.asakuchi.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   }
  }

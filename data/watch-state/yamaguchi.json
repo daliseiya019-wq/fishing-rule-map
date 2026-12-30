@@ -1,11 +1,11 @@
 {
  "sources": {
   "https://www.pref.yamaguchi.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.city.shimonoseki.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.city.ube.yamaguchi.jp/newslist.html": {
@@ -167,51 +167,67 @@
     "eaf77b7ff0d3",
     "f8ee5e9d770d",
     "aca9dbbc961d",
-    "5f5b4cc61639"
+    "5f5b4cc61639",
+    "599092f2dbec",
+    "d50ecc56ddf0",
+    "d5bb36a5a7ac",
+    "46fd35d026c8",
+    "08bafd3e92b1",
+    "6258e2ce3a2c",
+    "1786ab9777f0",
+    "d2daf0c89429",
+    "52116eb60139",
+    "68fc2696413f",
+    "ac0906c6f6f3",
+    "e10c9748b50d",
+    "ab95e3c05f3d",
+    "b2a2e2e8cbaf",
+    "f813c7886c87",
+    "55588ec547b9"
    ]
   },
   "https://www.city.yamaguchi.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.city.hagi.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.city.hofu.yamaguchi.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.city.iwakuni.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.city.hikari.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-20",
+   "lastmod": "2026-12-25",
    "seen": []
   },
   "https://www.city.nagato.yamaguchi.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.city-yanai.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.city.shunan.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.city.sanyo-onoda.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.town.suo-oshima.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.town.kaminoseki.lg.jp/wp-sitemap.xml": {
-   "lastmod": "2026-12-22",
+   "lastmod": "2026-12-25",
    "seen": [
     "6ff026799cb2",
     "1a235ec9b7a7",
@@ -370,7 +386,7 @@
    ]
   },
   "https://www.town.tabuse.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.town.hirao.lg.jp/news.html": {
@@ -395,7 +411,7 @@
    ]
   },
   "https://www.town.abu.lg.jp/wp-sitemap.xml": {
-   "lastmod": "2026-12-22",
+   "lastmod": "2026-12-28",
    "seen": [
     "ffc8f6077043",
     "51e1f50f18e0",

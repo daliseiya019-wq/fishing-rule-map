@@ -1,11 +1,11 @@
 {
  "sources": {
   "https://www.pref.kumamoto.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.city.kumamoto.jp/dynamic/sitemap.ashx": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": [
     "b5a08de7969d",
     "e3219a710900",
@@ -627,7 +627,7 @@
    ]
   },
   "https://www.city.minamata.lg.jp/dynamic/sitemap.ashx": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.city.tamana.lg.jp/rss/rc/1.xml": {
@@ -692,7 +692,17 @@
     "90e1fc904115",
     "82e73aba36d2",
     "89fd7c976a43",
-    "6cbf6549e16a"
+    "6cbf6549e16a",
+    "cff92d66f0c7",
+    "e58124a9f492",
+    "4cdee88293d8",
+    "6663bb586238",
+    "6b53c26de5e4",
+    "906b29ed04e4",
+    "13b95c5aec4e",
+    "a17a7c96b320",
+    "ee842bc348e7",
+    "7241bcfc7f1a"
    ]
   },
   "https://www.city.kamiamakusa.kumamoto.jp/rss/rc/999.xml": {
@@ -741,7 +751,16 @@
     "12eb9ff14687",
     "7d12643f2682",
     "0e6c7e3c3f4b",
-    "c369db5e5db4"
+    "c369db5e5db4",
+    "29c84cea38d6",
+    "ed54174b0787",
+    "1e426c349351",
+    "649c35721d14",
+    "567c073059a6",
+    "d753fb3f6a05",
+    "a7aa1ab46fb1",
+    "a9418c2335af",
+    "b0351e21212e"
    ]
   },
   "https://www.city.uki.kumamoto.jp/": {
@@ -1109,7 +1128,11 @@
     "5bc58f7aad60",
     "6d12734b1c0c",
     "09021ec51592",
-    "1047415f8408"
+    "1047415f8408",
+    "16826f04b5c7",
+    "499fe13da6ca",
+    "98f66ae22217",
+    "ec6b19ef4e1a"
    ]
   },
   "https://reihoku-kumamoto.jp/": {

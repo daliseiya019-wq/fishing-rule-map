@@ -248,7 +248,13 @@
     "fb45f245c856",
     "13a85ef1f554",
     "f5592f2ce924",
-    "c273bcf789d6"
+    "c273bcf789d6",
+    "8c688e6002b7",
+    "0015051b5a3b",
+    "dadec1d9a6b0",
+    "92c42682874f",
+    "103f1b2b5e5d",
+    "18511fe276cf"
    ]
   },
   "https://www.city.yokkaichi.lg.jp/www/rss/topics.rdf": {
@@ -1116,11 +1122,21 @@
     "22b89eacd835",
     "cf7cef1487e5",
     "b3a223b7a1c5",
-    "5cabe8ad61c0"
+    "5cabe8ad61c0",
+    "aa475d16f940",
+    "4fed1118403f",
+    "b58e0137d7d1",
+    "762b2f58c3a3",
+    "634f70e86173",
+    "566bfb849863",
+    "aaaf1ce88b82",
+    "fe152894c795",
+    "a3eb15ffa077",
+    "3e8a055764ee"
    ]
   },
   "https://www.city.matsusaka.mie.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.city.kuwana.lg.jp/shinchaku/index.html": {
@@ -1314,7 +1330,22 @@
     "8464106110da",
     "10570b3569eb",
     "6877e29b2f61",
-    "2548ae73a4d5"
+    "2548ae73a4d5",
+    "8e3da9a2f474",
+    "854f5e9c3876",
+    "78c1c1b0d958",
+    "8f67e762194c",
+    "ba409c1b3ccb",
+    "61d0f0d4c80e",
+    "67f6d8b07c63",
+    "bb9521b2e437",
+    "1d8b01bf820d",
+    "5ae5626d0cd8",
+    "88266d037456",
+    "12b9f280719d",
+    "3b22ea63175a",
+    "4c1eec2d33b9",
+    "ddc63a97c979"
    ]
   },
   "https://www.city.suzuka.lg.jp/newslist.html": {
@@ -1487,11 +1518,18 @@
     "6856242fca3b",
     "ae73a1a9dfe2",
     "c00749f839d4",
-    "a8354e355bf4"
+    "a8354e355bf4",
+    "205116e071fa",
+    "00ff6d2e1284",
+    "3ce0f110e4a2",
+    "606d731c8009",
+    "7f48aa1a7a0d",
+    "43daaa8feed9",
+    "5471fd78c971"
    ]
   },
   "https://www.city.owase.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-22",
+   "lastmod": "2026-12-28",
    "seen": [
     "47a66fe39c4c",
     "f8fe1e4da00a",
@@ -1503,7 +1541,7 @@
    "seen": []
   },
   "https://www.city.kumano.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-28",
    "seen": []
   },
   "https://www.city.shima.mie.jp/sitemap.xml": {
@@ -1590,11 +1628,14 @@
     "e533ccd50d79",
     "4df3c053c8cf",
     "8ba060c8d682",
-    "8ed809817bdb"
+    "8ed809817bdb",
+    "cd3cde935fb9",
+    "96a17b83fa66",
+    "4165fb0b8dfb"
    ]
   },
   "https://www.town.meiwa.mie.jp/sitemap.xml": {
-   "lastmod": "2026-12-15",
+   "lastmod": "2026-12-25",
    "seen": []
   },
   "https://www.town.taiki.mie.jp/sitemap.xml": {
@@ -1619,7 +1660,7 @@
    ]
   },
   "https://www.town.mie-kihoku.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-22",
+   "lastmod": "2026-12-28",
    "seen": []
   }
  }

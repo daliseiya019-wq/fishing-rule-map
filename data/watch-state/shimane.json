@@ -117,11 +117,20 @@
     "89b817918c60",
     "808ed495ff53",
     "a8b2ae22998e",
-    "9f45b81640e6"
+    "9f45b81640e6",
+    "3a6294b778b8",
+    "5a5875046941",
+    "8786ab8d1ed8",
+    "92fa99f8794f",
+    "08f77496b7dc",
+    "61cb71ec91c6",
+    "5abe857432e6",
+    "5ee8920d8e67",
+    "94c1daee104c"
    ]
   },
   "https://www.city.matsue.lg.jp/sitemap.xml": {
-   "lastmod": "2026-12-21",
+   "lastmod": "2026-12-28",
    "seen": []
   },
   "https://www.city.hamada.shimane.jp/www/rss/news.rdf": {
@@ -276,7 +285,24 @@
     "e1c7bc067a1b",
     "590da2e678af",
     "989b9f313bee",
-    "d6c885b5f9a9"
+    "d6c885b5f9a9",
+    "362782b7665d",
+    "e69c6b682af4",
+    "425dcac59d58",
+    "4ef486878169",
+    "356d631af3ee",
+    "f20187f0a666",
+    "12a0c60c9cc5",
+    "83f3e863c9d1",
+    "4fc73f05ecf2",
+    "60b0d7c9eaaf",
+    "78f48e309281",
+    "691d4e56c35c",
+    "a8bcc0925e17",
+    "27d7b36f080a",
+    "609b9ca7b779",
+    "fb33f881ff8d",
+    "6fc9178d8d59"
    ]
   },
   "https://www.city.izumo.shimane.jp/www/rss/topics.rdf": {
@@ -290,7 +316,12 @@
     "7f95e8519d32",
     "f9a41cee4cb7",
     "0125498b7aee",
-    "efeeb5432daf"
+    "efeeb5432daf",
+    "ef96ff2771c9",
+    "bebf2aaf13b0",
+    "675af4e2e4f5",
+    "5829e9fce698",
+    "4eb0dbb8110e"
    ]
   },
   "https://www.city.masuda.lg.jp/news_list.html": {
@@ -1261,15 +1292,26 @@
     "38231d3e3d50",
     "3373d82d0585",
     "a5566cbbf3f2",
-    "35346cc22833"
+    "35346cc22833",
+    "20a7c2b74f73",
+    "74962681cb8c",
+    "3575b4a6eb5e",
+    "bcf5848962aa",
+    "1a25b4a69c25",
+    "5cf951399f9e",
+    "b9c9e1140f86",
+    "ebccf4d4b2c9",
+    "c1ac2db73a40",
+    "1d487c0d1d0b",
+    "01822fe65cd0"
    ]
   },
   "https://www.city.gotsu.lg.jp/sitemap_index.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-30",
    "seen": []
   },
   "https://www.town.ama.shimane.jp/sitemap.xml": {
-   "lastmod": "2026-12-23",
+   "lastmod": "2026-12-28",
    "seen": [
     "cf28eb460f70",
     "421ff1f5fa44",
@@ -1413,7 +1455,8 @@
     "80048401d770",
     "56cdb7195fa7",
     "e5cfaeb325b4",
-    "5f1fa3dbcc0d"
+    "5f1fa3dbcc0d",
+    "0018f92ad880"
    ]
   },
   "http://www.vill.chibu.lg.jp/": {
@@ -1433,7 +1476,7 @@
    ]
   },
   "https://www.town.okinoshima.shimane.jp/sitemap.xml": {
-   "lastmod": "2026-12-22",
+   "lastmod": "2026-12-25",
    "seen": []
   }
  }
